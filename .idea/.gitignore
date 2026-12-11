@@ -1,0 +1,5 @@
+# Default Java and IntelliJ workspace files that should not be committed.
+workspace.xml
+usage.statistics.xml
+shelf/
+tasks.xml

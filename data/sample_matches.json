@@ -1,0 +1,5277 @@
+{
+  "meta": {
+    "dataset": "synthetic",
+    "generator": "tools/make_sample_data.mjs",
+    "seed": 20260115,
+    "generatedFor": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026, Category 2 (LoL)",
+    "patch": "26.2",
+    "note": "Every game here was generated, not collected. No GRID data, Riot API data or ladder data is used. Team and player names are fictional.",
+    "champions": 46,
+    "roles": [
+      "TOP",
+      "JNG",
+      "MID",
+      "BOT",
+      "SUP"
+    ]
+  },
+  "ourTeam": {
+    "id": "C9",
+    "name": "C9 (sample)",
+    "region": "LCS",
+    "note": "The analyst's own team in this demo. The roster here is fictional.",
+    "players": [
+      {
+        "id": "orion",
+        "name": "Orion",
+        "role": "TOP"
+      },
+      {
+        "id": "kestrel",
+        "name": "Kestrel",
+        "role": "JNG"
+      },
+      {
+        "id": "june",
+        "name": "June",
+        "role": "MID"
+      },
+      {
+        "id": "sol",
+        "name": "Sol",
+        "role": "BOT"
+      },
+      {
+        "id": "moss",
+        "name": "Moss",
+        "role": "SUP"
+      }
+    ]
+  },
+  "teams": [
+    {
+      "id": "MER",
+      "name": "Meridian Foxes",
+      "region": "LCK",
+      "strength": 0.58,
+      "bluePreference": 0.62,
+      "style": "early-dragon",
+      "pathing": "bot-start",
+      "players": [
+        {
+          "id": "hanul",
+          "name": "Hanul",
+          "role": "TOP"
+        },
+        {
+          "id": "rook",
+          "name": "Rook",
+          "role": "JNG"
+        },
+        {
+          "id": "verse",
+          "name": "Verse",
+          "role": "MID"
+        },
+        {
+          "id": "lumen",
+          "name": "Lumen",
+          "role": "BOT"
+        },
+        {
+          "id": "pivot",
+          "name": "Pivot",
+          "role": "SUP"
+        }
+      ]
+    },
+    {
+      "id": "NWV",
+      "name": "Northwind Vipers",
+      "region": "LEC",
+      "strength": 0.46,
+      "bluePreference": 0.48,
+      "style": "herald-priority",
+      "pathing": "top-start",
+      "players": [
+        {
+          "id": "berg",
+          "name": "Berg",
+          "role": "TOP"
+        },
+        {
+          "id": "frost",
+          "name": "Frost",
+          "role": "JNG"
+        },
+        {
+          "id": "nils",
+          "name": "Nils",
+          "role": "MID"
+        },
+        {
+          "id": "aster",
+          "name": "Aster",
+          "role": "BOT"
+        },
+        {
+          "id": "wren",
+          "name": "Wren",
+          "role": "SUP"
+        }
+      ]
+    },
+    {
+      "id": "HBK",
+      "name": "Harbor Kings",
+      "region": "LCS",
+      "strength": 0.52,
+      "bluePreference": 0.55,
+      "style": "scaling",
+      "pathing": "full-clear",
+      "players": [
+        {
+          "id": "mako",
+          "name": "Mako",
+          "role": "TOP"
+        },
+        {
+          "id": "dune",
+          "name": "Dune",
+          "role": "JNG"
+        },
+        {
+          "id": "cruz",
+          "name": "Cruz",
+          "role": "MID"
+        },
+        {
+          "id": "iris",
+          "name": "Iris",
+          "role": "BOT"
+        },
+        {
+          "id": "sable",
+          "name": "Sable",
+          "role": "SUP"
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "id": "MER-S1",
+      "teamId": "MER",
+      "opponentId": "C9",
+      "date": "2026-10-05",
+      "patch": "26.1",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "MER-S1",
+          "gameNumber": 1,
+          "patch": "26.1",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "aatrox",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "vi",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "karma",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "jinx",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "maokai",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "gnar",
+              "order": 1
+            },
+            {
+              "champion": "jarvan",
+              "order": 2
+            },
+            {
+              "champion": "ivern",
+              "order": 3
+            },
+            {
+              "champion": "ahri",
+              "order": 4
+            },
+            {
+              "champion": "orianna",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "02:18",
+            "firstTower": "10:00",
+            "firstDragon": {
+              "time": "06:24",
+              "type": "mountain"
+            },
+            "dragons": [
+              "07:36",
+              "12:12",
+              "18:54"
+            ],
+            "heralds": [
+              "10:30"
+            ],
+            "barons": [
+              "25:12"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:48"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:12"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:36"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "tri-top",
+              "minute": 7
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 4
+            },
+            {
+              "spot": "red-buff",
+              "minute": 2
+            },
+            {
+              "spot": "river-bot",
+              "minute": 5
+            },
+            {
+              "spot": "tri-top",
+              "minute": 18
+            },
+            {
+              "spot": "tri-top",
+              "minute": 19
+            },
+            {
+              "spot": "red-buff",
+              "minute": 15
+            },
+            {
+              "spot": "river-top",
+              "minute": 4
+            }
+          ],
+          "result": "loss",
+          "duration": "38:24",
+          "id": "MER-S1-G1"
+        },
+        {
+          "seriesId": "MER-S1",
+          "gameNumber": 2,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ksante",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "ivern",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "syndra",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "aphelios",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "braum",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "kaisa",
+              "order": 1
+            },
+            {
+              "champion": "jarvan",
+              "order": 2
+            },
+            {
+              "champion": "wukong",
+              "order": 3
+            },
+            {
+              "champion": "xayah",
+              "order": 4
+            },
+            {
+              "champion": "lillia",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "02:12",
+            "firstTower": "10:00",
+            "firstDragon": {
+              "time": "05:24",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:42",
+              "12:00",
+              "18:30"
+            ],
+            "heralds": [
+              "09:06"
+            ],
+            "barons": [
+              "22:42"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "02:00"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:48"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:54"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:24"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-top",
+              "minute": 19
+            },
+            {
+              "spot": "tri-bot",
+              "minute": 15
+            },
+            {
+              "spot": "river-bot",
+              "minute": 11
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 14
+            },
+            {
+              "spot": "river-top",
+              "minute": 1
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 12
+            },
+            {
+              "spot": "river-mid",
+              "minute": 10
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 7
+            }
+          ],
+          "result": "win",
+          "duration": "28:48",
+          "id": "MER-S1-G2"
+        },
+        {
+          "seriesId": "MER-S1",
+          "gameNumber": 3,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "rumble",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "sejuani",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "ryze",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "ashe",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "milio",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "rakan",
+              "order": 1
+            },
+            {
+              "champion": "orianna",
+              "order": 2
+            },
+            {
+              "champion": "lulu",
+              "order": 3
+            },
+            {
+              "champion": "corki",
+              "order": 4
+            },
+            {
+              "champion": "nidalee",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "05:00",
+            "firstTower": "14:00",
+            "firstDragon": {
+              "time": "06:48",
+              "type": "infernal"
+            },
+            "dragons": [
+              "07:00",
+              "12:00",
+              "18:36"
+            ],
+            "heralds": [
+              "09:36"
+            ],
+            "barons": [
+              "23:30"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:54"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:42"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:06"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-bot",
+              "minute": 14
+            },
+            {
+              "spot": "raptors",
+              "minute": 7
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 14
+            },
+            {
+              "spot": "river-top",
+              "minute": 7
+            },
+            {
+              "spot": "river-top",
+              "minute": 7
+            },
+            {
+              "spot": "raptors",
+              "minute": 20
+            },
+            {
+              "spot": "raptors",
+              "minute": 9
+            },
+            {
+              "spot": "river-mid",
+              "minute": 18
+            }
+          ],
+          "result": "win",
+          "duration": "31:30",
+          "id": "MER-S1-G3"
+        }
+      ]
+    },
+    {
+      "id": "MER-S2",
+      "teamId": "MER",
+      "opponentId": "C9",
+      "date": "2026-11-11",
+      "patch": "26.2",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "MER-S2",
+          "gameNumber": 1,
+          "patch": "26.2",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gnar",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "vi",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "hwei",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "jinx",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "nautilus",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "braum",
+              "order": 1
+            },
+            {
+              "champion": "ornn",
+              "order": 2
+            },
+            {
+              "champion": "maokai",
+              "order": 3
+            },
+            {
+              "champion": "rumble",
+              "order": 4
+            },
+            {
+              "champion": "nidalee",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "06:06",
+            "firstTower": "13:36",
+            "firstDragon": {
+              "time": "06:00",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:42",
+              "13:18",
+              "19:18"
+            ],
+            "heralds": [
+              "08:54"
+            ],
+            "barons": [
+              "21:12"
+            ],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:48"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:36"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:48"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:18"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "tri-top",
+              "minute": 13
+            },
+            {
+              "spot": "red-buff",
+              "minute": 8
+            },
+            {
+              "spot": "river-mid",
+              "minute": 10
+            },
+            {
+              "spot": "red-buff",
+              "minute": 11
+            },
+            {
+              "spot": "river-bot",
+              "minute": 17
+            },
+            {
+              "spot": "red-buff",
+              "minute": 9
+            },
+            {
+              "spot": "river-mid",
+              "minute": 17
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 1
+            }
+          ],
+          "result": "win",
+          "duration": "36:00",
+          "id": "MER-S2-G1"
+        },
+        {
+          "seriesId": "MER-S2",
+          "gameNumber": 2,
+          "patch": "26.2",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ornn",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "gragas",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "orianna",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "aphelios",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "lulu",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "rakan",
+              "order": 1
+            },
+            {
+              "champion": "sivir",
+              "order": 2
+            },
+            {
+              "champion": "taliyah",
+              "order": 3
+            },
+            {
+              "champion": "rumble",
+              "order": 4
+            },
+            {
+              "champion": "ksante",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:12",
+            "firstTower": "09:36",
+            "firstDragon": {
+              "time": "04:42",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:24",
+              "13:12",
+              "19:06"
+            ],
+            "heralds": [
+              "08:30"
+            ],
+            "barons": [
+              "27:18"
+            ],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:42"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:30"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:48"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:12"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-mid",
+              "minute": 15
+            },
+            {
+              "spot": "red-buff",
+              "minute": 8
+            },
+            {
+              "spot": "raptors",
+              "minute": 19
+            },
+            {
+              "spot": "river-top",
+              "minute": 13
+            },
+            {
+              "spot": "river-mid",
+              "minute": 7
+            },
+            {
+              "spot": "red-buff",
+              "minute": 15
+            },
+            {
+              "spot": "red-buff",
+              "minute": 1
+            },
+            {
+              "spot": "tri-top",
+              "minute": 11
+            }
+          ],
+          "result": "win",
+          "duration": "36:06",
+          "id": "MER-S2-G2"
+        },
+        {
+          "seriesId": "MER-S2",
+          "gameNumber": 3,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "renekton",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "nidalee",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "corki",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "kaisa",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "alistar",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "sivir",
+              "order": 1
+            },
+            {
+              "champion": "ahri",
+              "order": 2
+            },
+            {
+              "champion": "rell",
+              "order": 3
+            },
+            {
+              "champion": "jarvan",
+              "order": 4
+            },
+            {
+              "champion": "ksante",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:36",
+            "firstTower": "11:36",
+            "firstDragon": {
+              "time": "06:30",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:06",
+              "13:06",
+              "19:00"
+            ],
+            "heralds": [
+              "10:48"
+            ],
+            "barons": [
+              "26:30"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:30"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:30"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:48"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:12"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-bot",
+              "minute": 18
+            },
+            {
+              "spot": "tri-bot",
+              "minute": 7
+            },
+            {
+              "spot": "river-bot",
+              "minute": 9
+            },
+            {
+              "spot": "raptors",
+              "minute": 14
+            },
+            {
+              "spot": "river-mid",
+              "minute": 17
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 2
+            },
+            {
+              "spot": "raptors",
+              "minute": 5
+            },
+            {
+              "spot": "river-bot",
+              "minute": 2
+            }
+          ],
+          "result": "win",
+          "duration": "36:18",
+          "id": "MER-S2-G3"
+        }
+      ]
+    },
+    {
+      "id": "MER-S3",
+      "teamId": "MER",
+      "opponentId": "C9",
+      "date": "2026-12-17",
+      "patch": "26.1",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "MER-S3",
+          "gameNumber": 1,
+          "patch": "26.1",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gwen",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "nidalee",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "azir",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "xayah",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "braum",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "wukong",
+              "order": 1
+            },
+            {
+              "champion": "orianna",
+              "order": 2
+            },
+            {
+              "champion": "vi",
+              "order": 3
+            },
+            {
+              "champion": "milio",
+              "order": 4
+            },
+            {
+              "champion": "lillia",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "06:00",
+            "firstTower": "13:18",
+            "firstDragon": {
+              "time": "07:00",
+              "type": "infernal"
+            },
+            "dragons": [
+              "05:06",
+              "11:24",
+              "18:18"
+            ],
+            "heralds": [
+              "10:48"
+            ],
+            "barons": [
+              "20:42"
+            ],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:36"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "03:00"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:42"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:36"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-mid",
+              "minute": 12
+            },
+            {
+              "spot": "river-bot",
+              "minute": 8
+            },
+            {
+              "spot": "river-mid",
+              "minute": 19
+            },
+            {
+              "spot": "river-bot",
+              "minute": 17
+            },
+            {
+              "spot": "raptors",
+              "minute": 13
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 13
+            },
+            {
+              "spot": "raptors",
+              "minute": 10
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 4
+            }
+          ],
+          "result": "loss",
+          "duration": "34:00",
+          "id": "MER-S3-G1"
+        },
+        {
+          "seriesId": "MER-S3",
+          "gameNumber": 2,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "jax",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "sejuani",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "hwei",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "kaisa",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "karma",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "orianna",
+              "order": 1
+            },
+            {
+              "champion": "rakan",
+              "order": 2
+            },
+            {
+              "champion": "aatrox",
+              "order": 3
+            },
+            {
+              "champion": "renata",
+              "order": 4
+            },
+            {
+              "champion": "vi",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:36",
+            "firstTower": "11:18",
+            "firstDragon": {
+              "time": "05:12",
+              "type": "infernal"
+            },
+            "dragons": [
+              "05:24",
+              "11:30",
+              "18:30"
+            ],
+            "heralds": [
+              "08:24"
+            ],
+            "barons": [],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:30"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:54"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:30"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:48"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-top",
+              "minute": 8
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 13
+            },
+            {
+              "spot": "river-top",
+              "minute": 3
+            },
+            {
+              "spot": "tri-bot",
+              "minute": 4
+            },
+            {
+              "spot": "river-top",
+              "minute": 18
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 12
+            },
+            {
+              "spot": "river-bot",
+              "minute": 1
+            },
+            {
+              "spot": "river-top",
+              "minute": 14
+            }
+          ],
+          "result": "win",
+          "duration": "27:36",
+          "id": "MER-S3-G2"
+        },
+        {
+          "seriesId": "MER-S3",
+          "gameNumber": 3,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ksante",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "wukong",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "syndra",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "ashe",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "milio",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "orianna",
+              "order": 1
+            },
+            {
+              "champion": "ornn",
+              "order": 2
+            },
+            {
+              "champion": "kalista",
+              "order": 3
+            },
+            {
+              "champion": "nautilus",
+              "order": 4
+            },
+            {
+              "champion": "xin",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:12",
+            "firstTower": "09:18",
+            "firstDragon": {
+              "time": "06:30",
+              "type": "infernal"
+            },
+            "dragons": [
+              "05:36",
+              "11:30",
+              "18:36"
+            ],
+            "heralds": [
+              "08:54"
+            ],
+            "barons": [
+              "22:24"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:42"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:30"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:48"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-top",
+              "minute": 20
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 15
+            },
+            {
+              "spot": "river-top",
+              "minute": 18
+            },
+            {
+              "spot": "river-top",
+              "minute": 8
+            },
+            {
+              "spot": "river-top",
+              "minute": 19
+            },
+            {
+              "spot": "river-top",
+              "minute": 11
+            },
+            {
+              "spot": "river-top",
+              "minute": 9
+            },
+            {
+              "spot": "river-mid",
+              "minute": 18
+            }
+          ],
+          "result": "win",
+          "duration": "38:06",
+          "id": "MER-S3-G3"
+        }
+      ]
+    },
+    {
+      "id": "MER-S4",
+      "teamId": "MER",
+      "opponentId": "C9",
+      "date": "2026-10-23",
+      "patch": "26.2",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "MER-S4",
+          "gameNumber": 1,
+          "patch": "26.2",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "rumble",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "sejuani",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "azir",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "jinx",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "rakan",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "sivir",
+              "order": 1
+            },
+            {
+              "champion": "yone",
+              "order": 2
+            },
+            {
+              "champion": "orianna",
+              "order": 3
+            },
+            {
+              "champion": "ksante",
+              "order": 4
+            },
+            {
+              "champion": "ryze",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:12",
+            "firstTower": "12:36",
+            "firstDragon": {
+              "time": "06:00",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:00",
+              "11:30",
+              "20:24"
+            ],
+            "heralds": [
+              "08:24"
+            ],
+            "barons": [
+              "27:06"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:30"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:12"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:36"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-mid",
+              "minute": 12
+            },
+            {
+              "spot": "river-top",
+              "minute": 15
+            },
+            {
+              "spot": "raptors",
+              "minute": 13
+            },
+            {
+              "spot": "tri-top",
+              "minute": 6
+            },
+            {
+              "spot": "tri-top",
+              "minute": 8
+            },
+            {
+              "spot": "river-top",
+              "minute": 5
+            },
+            {
+              "spot": "river-top",
+              "minute": 11
+            },
+            {
+              "spot": "tri-top",
+              "minute": 9
+            }
+          ],
+          "result": "loss",
+          "duration": "34:30",
+          "id": "MER-S4-G1"
+        },
+        {
+          "seriesId": "MER-S4",
+          "gameNumber": 2,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ksante",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "ivern",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "yone",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "ezreal",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "nautilus",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "vi",
+              "order": 1
+            },
+            {
+              "champion": "aphelios",
+              "order": 2
+            },
+            {
+              "champion": "taliyah",
+              "order": 3
+            },
+            {
+              "champion": "braum",
+              "order": 4
+            },
+            {
+              "champion": "xayah",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:18",
+            "firstTower": "12:30",
+            "firstDragon": {
+              "time": "06:54",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:54",
+              "11:42",
+              "20:48"
+            ],
+            "heralds": [
+              "09:48"
+            ],
+            "barons": [
+              "22:36"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "02:00"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:30"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:36"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:42"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "blue-buff",
+              "minute": 15
+            },
+            {
+              "spot": "raptors",
+              "minute": 1
+            },
+            {
+              "spot": "raptors",
+              "minute": 16
+            },
+            {
+              "spot": "raptors",
+              "minute": 20
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 11
+            },
+            {
+              "spot": "river-bot",
+              "minute": 2
+            },
+            {
+              "spot": "river-mid",
+              "minute": 12
+            },
+            {
+              "spot": "river-bot",
+              "minute": 7
+            }
+          ],
+          "result": "win",
+          "duration": "29:00",
+          "id": "MER-S4-G2"
+        },
+        {
+          "seriesId": "MER-S4",
+          "gameNumber": 3,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "jax",
+              "player": "hanul",
+              "playerName": "Hanul"
+            },
+            {
+              "role": "JNG",
+              "champion": "jarvan",
+              "player": "rook",
+              "playerName": "Rook"
+            },
+            {
+              "role": "MID",
+              "champion": "syndra",
+              "player": "verse",
+              "playerName": "Verse"
+            },
+            {
+              "role": "BOT",
+              "champion": "sivir",
+              "player": "lumen",
+              "playerName": "Lumen"
+            },
+            {
+              "role": "SUP",
+              "champion": "alistar",
+              "player": "pivot",
+              "playerName": "Pivot"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "renekton",
+              "order": 1
+            },
+            {
+              "champion": "xin",
+              "order": 2
+            },
+            {
+              "champion": "rell",
+              "order": 3
+            },
+            {
+              "champion": "aatrox",
+              "order": 4
+            },
+            {
+              "champion": "aphelios",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:36",
+            "firstTower": "08:30",
+            "firstDragon": {
+              "time": "05:30",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:36",
+              "11:42",
+              "20:42"
+            ],
+            "heralds": [
+              "09:18"
+            ],
+            "barons": [
+              "21:48"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:30"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:48"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:42"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:42"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-top",
+              "minute": 17
+            },
+            {
+              "spot": "raptors",
+              "minute": 4
+            },
+            {
+              "spot": "tri-bot",
+              "minute": 14
+            },
+            {
+              "spot": "river-bot",
+              "minute": 10
+            },
+            {
+              "spot": "river-bot",
+              "minute": 4
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 6
+            },
+            {
+              "spot": "river-top",
+              "minute": 17
+            },
+            {
+              "spot": "river-top",
+              "minute": 8
+            }
+          ],
+          "result": "win",
+          "duration": "36:48",
+          "id": "MER-S4-G3"
+        }
+      ]
+    },
+    {
+      "id": "NWV-S1",
+      "teamId": "NWV",
+      "opponentId": "C9",
+      "date": "2026-10-09",
+      "patch": "26.1",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "NWV-S1",
+          "gameNumber": 1,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gragas",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "maokai",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "yone",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "jinx",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "milio",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "azir",
+              "order": 1
+            },
+            {
+              "champion": "lillia",
+              "order": 2
+            },
+            {
+              "champion": "varus",
+              "order": 3
+            },
+            {
+              "champion": "renekton",
+              "order": 4
+            },
+            {
+              "champion": "ezreal",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:24",
+            "firstTower": "10:48",
+            "firstDragon": {
+              "time": "07:06",
+              "type": "mountain"
+            },
+            "dragons": [
+              "07:00",
+              "12:42",
+              "18:06"
+            ],
+            "heralds": [
+              "10:36"
+            ],
+            "barons": [
+              "24:54"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:36"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:54"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:30"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:24"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "herald-pit",
+              "minute": 14
+            },
+            {
+              "spot": "red-buff",
+              "minute": 18
+            },
+            {
+              "spot": "river-top",
+              "minute": 15
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 9
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 3
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 20
+            },
+            {
+              "spot": "red-buff",
+              "minute": 18
+            },
+            {
+              "spot": "river-bot",
+              "minute": 8
+            }
+          ],
+          "result": "win",
+          "duration": "29:00",
+          "id": "NWV-S1-G1"
+        },
+        {
+          "seriesId": "NWV-S1",
+          "gameNumber": 2,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ornn",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "sejuani",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "taliyah",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "varus",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "braum",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "renekton",
+              "order": 1
+            },
+            {
+              "champion": "azir",
+              "order": 2
+            },
+            {
+              "champion": "aphelios",
+              "order": 3
+            },
+            {
+              "champion": "wukong",
+              "order": 4
+            },
+            {
+              "champion": "ryze",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:18",
+            "firstTower": "10:54",
+            "firstDragon": {
+              "time": "06:12",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:12",
+              "12:30",
+              "17:36"
+            ],
+            "heralds": [
+              "09:12"
+            ],
+            "barons": [
+              "22:24"
+            ],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:36"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:18"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:54"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:12"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-mid",
+              "minute": 18
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 7
+            },
+            {
+              "spot": "river-mid",
+              "minute": 10
+            },
+            {
+              "spot": "river-top",
+              "minute": 14
+            },
+            {
+              "spot": "tri-top",
+              "minute": 2
+            },
+            {
+              "spot": "tri-top",
+              "minute": 11
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 19
+            },
+            {
+              "spot": "tri-top",
+              "minute": 11
+            }
+          ],
+          "result": "loss",
+          "duration": "30:24",
+          "id": "NWV-S1-G2"
+        },
+        {
+          "seriesId": "NWV-S1",
+          "gameNumber": 3,
+          "patch": "26.1",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gwen",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "lillia",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "ryze",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "aphelios",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "rell",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "nidalee",
+              "order": 1
+            },
+            {
+              "champion": "kaisa",
+              "order": 2
+            },
+            {
+              "champion": "xin",
+              "order": 3
+            },
+            {
+              "champion": "wukong",
+              "order": 4
+            },
+            {
+              "champion": "hwei",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "02:54",
+            "firstTower": "08:48",
+            "firstDragon": {
+              "time": "07:30",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:24",
+              "12:30",
+              "17:48"
+            ],
+            "heralds": [
+              "09:42"
+            ],
+            "barons": [
+              "23:12"
+            ],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:48"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:54"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:18"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "tri-bot",
+              "minute": 15
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 8
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 1
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 12
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 11
+            },
+            {
+              "spot": "tri-bot",
+              "minute": 5
+            },
+            {
+              "spot": "tri-bot",
+              "minute": 15
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 1
+            }
+          ],
+          "result": "loss",
+          "duration": "30:12",
+          "id": "NWV-S1-G3"
+        }
+      ]
+    },
+    {
+      "id": "NWV-S2",
+      "teamId": "NWV",
+      "opponentId": "C9",
+      "date": "2026-11-15",
+      "patch": "26.2",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "NWV-S2",
+          "gameNumber": 1,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ornn",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "jarvan",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "orianna",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "ashe",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "renata",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "jinx",
+              "order": 1
+            },
+            {
+              "champion": "corki",
+              "order": 2
+            },
+            {
+              "champion": "rumble",
+              "order": 3
+            },
+            {
+              "champion": "lulu",
+              "order": 4
+            },
+            {
+              "champion": "sejuani",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "05:54",
+            "firstTower": "13:48",
+            "firstDragon": {
+              "time": "06:36",
+              "type": "infernal"
+            },
+            "dragons": [
+              "07:12",
+              "11:36",
+              "20:00"
+            ],
+            "heralds": [
+              "10:12"
+            ],
+            "barons": [
+              "26:42"
+            ],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "02:00"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:48"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:18"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "herald-pit",
+              "minute": 5
+            },
+            {
+              "spot": "red-buff",
+              "minute": 18
+            },
+            {
+              "spot": "river-mid",
+              "minute": 9
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 15
+            },
+            {
+              "spot": "river-top",
+              "minute": 6
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 4
+            },
+            {
+              "spot": "red-buff",
+              "minute": 17
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 5
+            }
+          ],
+          "result": "win",
+          "duration": "34:36",
+          "id": "NWV-S2-G1"
+        },
+        {
+          "seriesId": "NWV-S2",
+          "gameNumber": 2,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gragas",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "maokai",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "hwei",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "kaisa",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "alistar",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "sylas",
+              "order": 1
+            },
+            {
+              "champion": "ivern",
+              "order": 2
+            },
+            {
+              "champion": "azir",
+              "order": 3
+            },
+            {
+              "champion": "rell",
+              "order": 4
+            },
+            {
+              "champion": "gwen",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:06",
+            "firstTower": "09:48",
+            "firstDragon": {
+              "time": "05:12",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:54",
+              "11:30",
+              "19:48"
+            ],
+            "heralds": [
+              "09:42"
+            ],
+            "barons": [
+              "25:54"
+            ],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:54"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:48"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:18"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "herald-pit",
+              "minute": 13
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 17
+            },
+            {
+              "spot": "river-mid",
+              "minute": 13
+            },
+            {
+              "spot": "river-bot",
+              "minute": 11
+            },
+            {
+              "spot": "tri-top",
+              "minute": 4
+            },
+            {
+              "spot": "red-buff",
+              "minute": 4
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 10
+            },
+            {
+              "spot": "river-bot",
+              "minute": 19
+            }
+          ],
+          "result": "loss",
+          "duration": "36:06",
+          "id": "NWV-S2-G2"
+        },
+        {
+          "seriesId": "NWV-S2",
+          "gameNumber": 3,
+          "patch": "26.2",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "jax",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "vi",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "syndra",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "xayah",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "nautilus",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "azir",
+              "order": 1
+            },
+            {
+              "champion": "karma",
+              "order": 2
+            },
+            {
+              "champion": "kalista",
+              "order": 3
+            },
+            {
+              "champion": "milio",
+              "order": 4
+            },
+            {
+              "champion": "renekton",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:24",
+            "firstTower": "11:54",
+            "firstDragon": {
+              "time": "07:00",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:36",
+              "11:30",
+              "19:42"
+            ],
+            "heralds": [
+              "09:18"
+            ],
+            "barons": [
+              "25:00"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:48"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:24"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:24"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-bot",
+              "minute": 13
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 12
+            },
+            {
+              "spot": "river-top",
+              "minute": 9
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 6
+            },
+            {
+              "spot": "river-bot",
+              "minute": 17
+            },
+            {
+              "spot": "tri-bot",
+              "minute": 2
+            },
+            {
+              "spot": "river-bot",
+              "minute": 5
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 7
+            }
+          ],
+          "result": "loss",
+          "duration": "30:30",
+          "id": "NWV-S2-G3"
+        }
+      ]
+    },
+    {
+      "id": "NWV-S3",
+      "teamId": "NWV",
+      "opponentId": "C9",
+      "date": "2026-12-21",
+      "patch": "26.1",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "NWV-S3",
+          "gameNumber": 1,
+          "patch": "26.1",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "rumble",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "maokai",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "taliyah",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "ashe",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "rell",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "braum",
+              "order": 1
+            },
+            {
+              "champion": "azir",
+              "order": 2
+            },
+            {
+              "champion": "sejuani",
+              "order": 3
+            },
+            {
+              "champion": "ryze",
+              "order": 4
+            },
+            {
+              "champion": "ksante",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "02:42",
+            "firstTower": "10:48",
+            "firstDragon": {
+              "time": "06:30",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:48",
+              "12:24",
+              "19:18"
+            ],
+            "heralds": [
+              "11:12"
+            ],
+            "barons": [
+              "24:00"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "01:24"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:30"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:42"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-mid",
+              "minute": 4
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 10
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 4
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 14
+            },
+            {
+              "spot": "river-mid",
+              "minute": 2
+            },
+            {
+              "spot": "river-bot",
+              "minute": 3
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 6
+            },
+            {
+              "spot": "river-mid",
+              "minute": 11
+            }
+          ],
+          "result": "loss",
+          "duration": "32:00",
+          "id": "NWV-S3-G1"
+        },
+        {
+          "seriesId": "NWV-S3",
+          "gameNumber": 2,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gragas",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "sejuani",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "karma",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "varus",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "braum",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "ksante",
+              "order": 1
+            },
+            {
+              "champion": "kalista",
+              "order": 2
+            },
+            {
+              "champion": "lulu",
+              "order": 3
+            },
+            {
+              "champion": "azir",
+              "order": 4
+            },
+            {
+              "champion": "gwen",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "05:30",
+            "firstTower": "08:48",
+            "firstDragon": {
+              "time": "07:54",
+              "type": "mountain"
+            },
+            "dragons": [
+              "07:06",
+              "12:24",
+              "19:24"
+            ],
+            "heralds": [
+              "08:48"
+            ],
+            "barons": [],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "01:36"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:30"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:24"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:24"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-bot",
+              "minute": 5
+            },
+            {
+              "spot": "river-top",
+              "minute": 8
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 7
+            },
+            {
+              "spot": "river-mid",
+              "minute": 14
+            },
+            {
+              "spot": "river-mid",
+              "minute": 15
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 2
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 19
+            },
+            {
+              "spot": "river-top",
+              "minute": 17
+            }
+          ],
+          "result": "win",
+          "duration": "31:24",
+          "id": "NWV-S3-G2"
+        },
+        {
+          "seriesId": "NWV-S3",
+          "gameNumber": 3,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ornn",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "lillia",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "sylas",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "kaisa",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "renata",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "jarvan",
+              "order": 1
+            },
+            {
+              "champion": "gwen",
+              "order": 2
+            },
+            {
+              "champion": "jinx",
+              "order": 3
+            },
+            {
+              "champion": "azir",
+              "order": 4
+            },
+            {
+              "champion": "nidalee",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:12",
+            "firstTower": "12:48",
+            "firstDragon": {
+              "time": "06:00",
+              "type": "mountain"
+            },
+            "dragons": [
+              "07:24",
+              "12:30",
+              "19:36"
+            ],
+            "heralds": [
+              "09:18"
+            ],
+            "barons": [
+              "25:42"
+            ],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:48"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:36"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:30"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:48"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "baron-pit",
+              "minute": 19
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 11
+            },
+            {
+              "spot": "river-top",
+              "minute": 6
+            },
+            {
+              "spot": "river-bot",
+              "minute": 12
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 2
+            },
+            {
+              "spot": "river-top",
+              "minute": 10
+            },
+            {
+              "spot": "red-buff",
+              "minute": 17
+            },
+            {
+              "spot": "river-top",
+              "minute": 11
+            }
+          ],
+          "result": "win",
+          "duration": "31:42",
+          "id": "NWV-S3-G3"
+        }
+      ]
+    },
+    {
+      "id": "NWV-S4",
+      "teamId": "NWV",
+      "opponentId": "C9",
+      "date": "2026-10-27",
+      "patch": "26.2",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "NWV-S4",
+          "gameNumber": 1,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gragas",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "jarvan",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "taliyah",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "varus",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "renata",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "yone",
+              "order": 1
+            },
+            {
+              "champion": "syndra",
+              "order": 2
+            },
+            {
+              "champion": "azir",
+              "order": 3
+            },
+            {
+              "champion": "aphelios",
+              "order": 4
+            },
+            {
+              "champion": "karma",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:24",
+            "firstTower": "11:30",
+            "firstDragon": {
+              "time": "05:36",
+              "type": "mountain"
+            },
+            "dragons": [
+              "07:00",
+              "13:30",
+              "19:18"
+            ],
+            "heralds": [
+              "11:00"
+            ],
+            "barons": [
+              "24:54"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "02:06"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:36"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:24"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:36"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "herald-pit",
+              "minute": 5
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 6
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 19
+            },
+            {
+              "spot": "river-top",
+              "minute": 19
+            },
+            {
+              "spot": "tri-top",
+              "minute": 14
+            },
+            {
+              "spot": "tri-top",
+              "minute": 10
+            },
+            {
+              "spot": "river-bot",
+              "minute": 14
+            },
+            {
+              "spot": "river-bot",
+              "minute": 1
+            }
+          ],
+          "result": "loss",
+          "duration": "30:12",
+          "id": "NWV-S4-G1"
+        },
+        {
+          "seriesId": "NWV-S4",
+          "gameNumber": 2,
+          "patch": "26.2",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gwen",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "xin",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "corki",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "aphelios",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "rell",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "lulu",
+              "order": 1
+            },
+            {
+              "champion": "azir",
+              "order": 2
+            },
+            {
+              "champion": "hwei",
+              "order": 3
+            },
+            {
+              "champion": "syndra",
+              "order": 4
+            },
+            {
+              "champion": "rumble",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:24",
+            "firstTower": "11:30",
+            "firstDragon": {
+              "time": "06:36",
+              "type": "infernal"
+            },
+            "dragons": [
+              "04:42",
+              "13:42",
+              "19:42"
+            ],
+            "heralds": [
+              "09:30"
+            ],
+            "barons": [],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:48"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:18"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:42"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "tri-bot",
+              "minute": 17
+            },
+            {
+              "spot": "river-top",
+              "minute": 7
+            },
+            {
+              "spot": "river-bot",
+              "minute": 11
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 16
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 4
+            },
+            {
+              "spot": "river-bot",
+              "minute": 10
+            },
+            {
+              "spot": "river-top",
+              "minute": 3
+            },
+            {
+              "spot": "river-mid",
+              "minute": 10
+            }
+          ],
+          "result": "win",
+          "duration": "29:48",
+          "id": "NWV-S4-G2"
+        },
+        {
+          "seriesId": "NWV-S4",
+          "gameNumber": 3,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ornn",
+              "player": "berg",
+              "playerName": "Berg"
+            },
+            {
+              "role": "JNG",
+              "champion": "lillia",
+              "player": "frost",
+              "playerName": "Frost"
+            },
+            {
+              "role": "MID",
+              "champion": "ahri",
+              "player": "nils",
+              "playerName": "Nils"
+            },
+            {
+              "role": "BOT",
+              "champion": "ashe",
+              "player": "aster",
+              "playerName": "Aster"
+            },
+            {
+              "role": "SUP",
+              "champion": "lulu",
+              "player": "wren",
+              "playerName": "Wren"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "kaisa",
+              "order": 1
+            },
+            {
+              "champion": "sejuani",
+              "order": 2
+            },
+            {
+              "champion": "ezreal",
+              "order": 3
+            },
+            {
+              "champion": "syndra",
+              "order": 4
+            },
+            {
+              "champion": "ksante",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:48",
+            "firstTower": "13:30",
+            "firstDragon": {
+              "time": "05:12",
+              "type": "infernal"
+            },
+            "dragons": [
+              "07:36",
+              "13:36",
+              "19:36"
+            ],
+            "heralds": [
+              "09:06"
+            ],
+            "barons": [
+              "26:36"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:48"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:48"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:36"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-bot",
+              "minute": 18
+            },
+            {
+              "spot": "red-buff",
+              "minute": 7
+            },
+            {
+              "spot": "river-bot",
+              "minute": 10
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 9
+            },
+            {
+              "spot": "river-mid",
+              "minute": 3
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 13
+            },
+            {
+              "spot": "red-buff",
+              "minute": 9
+            },
+            {
+              "spot": "river-bot",
+              "minute": 7
+            }
+          ],
+          "result": "win",
+          "duration": "33:18",
+          "id": "NWV-S4-G3"
+        }
+      ]
+    },
+    {
+      "id": "HBK-S1",
+      "teamId": "HBK",
+      "opponentId": "C9",
+      "date": "2026-10-13",
+      "patch": "26.1",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "HBK-S1",
+          "gameNumber": 1,
+          "patch": "26.1",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gwen",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "vi",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "ryze",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "xayah",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "rell",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "sejuani",
+              "order": 1
+            },
+            {
+              "champion": "braum",
+              "order": 2
+            },
+            {
+              "champion": "renekton",
+              "order": 3
+            },
+            {
+              "champion": "varus",
+              "order": 4
+            },
+            {
+              "champion": "lulu",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:18",
+            "firstTower": "11:24",
+            "firstDragon": {
+              "time": "05:18",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:42",
+              "11:54",
+              "17:12"
+            ],
+            "heralds": [
+              "11:00"
+            ],
+            "barons": [
+              "26:18"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "01:42"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:36"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:42"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:18"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "wolves",
+              "minute": 12
+            },
+            {
+              "spot": "wolves",
+              "minute": 7
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 2
+            },
+            {
+              "spot": "red-buff",
+              "minute": 19
+            },
+            {
+              "spot": "red-buff",
+              "minute": 18
+            },
+            {
+              "spot": "red-buff",
+              "minute": 3
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 18
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 6
+            }
+          ],
+          "result": "loss",
+          "duration": "38:36",
+          "id": "HBK-S1-G1"
+        },
+        {
+          "seriesId": "HBK-S1",
+          "gameNumber": 2,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gnar",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "maokai",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "taliyah",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "sivir",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "lulu",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "milio",
+              "order": 1
+            },
+            {
+              "champion": "alistar",
+              "order": 2
+            },
+            {
+              "champion": "renekton",
+              "order": 3
+            },
+            {
+              "champion": "nautilus",
+              "order": 4
+            },
+            {
+              "champion": "aphelios",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:12",
+            "firstTower": "11:24",
+            "firstDragon": {
+              "time": "07:30",
+              "type": "infernal"
+            },
+            "dragons": [
+              "05:48",
+              "11:42",
+              "20:48"
+            ],
+            "heralds": [
+              "09:36"
+            ],
+            "barons": [
+              "23:42"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:30"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:42"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:06"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-bot",
+              "minute": 19
+            },
+            {
+              "spot": "river-top",
+              "minute": 6
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 10
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 4
+            },
+            {
+              "spot": "river-bot",
+              "minute": 10
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 2
+            },
+            {
+              "spot": "river-top",
+              "minute": 10
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 16
+            }
+          ],
+          "result": "win",
+          "duration": "27:00",
+          "id": "HBK-S1-G2"
+        },
+        {
+          "seriesId": "HBK-S1",
+          "gameNumber": 3,
+          "patch": "26.1",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "jax",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "sejuani",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "corki",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "kalista",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "braum",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "renekton",
+              "order": 1
+            },
+            {
+              "champion": "xin",
+              "order": 2
+            },
+            {
+              "champion": "nautilus",
+              "order": 3
+            },
+            {
+              "champion": "kaisa",
+              "order": 4
+            },
+            {
+              "champion": "ashe",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "06:06",
+            "firstTower": "09:24",
+            "firstDragon": {
+              "time": "05:42",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:06",
+              "11:42",
+              "21:00"
+            ],
+            "heralds": [
+              "10:06"
+            ],
+            "barons": [
+              "24:36"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:24"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:30"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:42"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:12"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-top",
+              "minute": 17
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 6
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 20
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 2
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 19
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 15
+            },
+            {
+              "spot": "river-bot",
+              "minute": 6
+            },
+            {
+              "spot": "wolves",
+              "minute": 7
+            }
+          ],
+          "result": "loss",
+          "duration": "38:54",
+          "id": "HBK-S1-G3"
+        }
+      ]
+    },
+    {
+      "id": "HBK-S2",
+      "teamId": "HBK",
+      "opponentId": "C9",
+      "date": "2026-11-19",
+      "patch": "26.2",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "HBK-S2",
+          "gameNumber": 1,
+          "patch": "26.2",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "jax",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "wukong",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "syndra",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "ashe",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "maokai",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "orianna",
+              "order": 1
+            },
+            {
+              "champion": "ornn",
+              "order": 2
+            },
+            {
+              "champion": "aphelios",
+              "order": 3
+            },
+            {
+              "champion": "nidalee",
+              "order": 4
+            },
+            {
+              "champion": "jarvan",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:48",
+            "firstTower": "14:24",
+            "firstDragon": {
+              "time": "04:48",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:54",
+              "13:48",
+              "19:06"
+            ],
+            "heralds": [
+              "10:30"
+            ],
+            "barons": [
+              "21:06"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:18"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:24"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "herald-pit",
+              "minute": 9
+            },
+            {
+              "spot": "red-buff",
+              "minute": 12
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 10
+            },
+            {
+              "spot": "red-buff",
+              "minute": 13
+            },
+            {
+              "spot": "river-top",
+              "minute": 5
+            },
+            {
+              "spot": "red-buff",
+              "minute": 19
+            },
+            {
+              "spot": "river-bot",
+              "minute": 7
+            },
+            {
+              "spot": "river-bot",
+              "minute": 12
+            }
+          ],
+          "result": "loss",
+          "duration": "38:48",
+          "id": "HBK-S2-G1"
+        },
+        {
+          "seriesId": "HBK-S2",
+          "gameNumber": 2,
+          "patch": "26.2",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "aatrox",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "vi",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "yone",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "varus",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "milio",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "xin",
+              "order": 1
+            },
+            {
+              "champion": "renata",
+              "order": 2
+            },
+            {
+              "champion": "braum",
+              "order": 3
+            },
+            {
+              "champion": "orianna",
+              "order": 4
+            },
+            {
+              "champion": "sejuani",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "06:12",
+            "firstTower": "10:24",
+            "firstDragon": {
+              "time": "06:36",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:36",
+              "13:42",
+              "19:00"
+            ],
+            "heralds": [
+              "10:06"
+            ],
+            "barons": [
+              "27:12"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:36"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:36"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:54"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:12"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "blue-buff",
+              "minute": 3
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 3
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 12
+            },
+            {
+              "spot": "wolves",
+              "minute": 19
+            },
+            {
+              "spot": "river-bot",
+              "minute": 2
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 6
+            },
+            {
+              "spot": "red-buff",
+              "minute": 7
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 10
+            }
+          ],
+          "result": "win",
+          "duration": "28:12",
+          "id": "HBK-S2-G2"
+        },
+        {
+          "seriesId": "HBK-S2",
+          "gameNumber": 3,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gwen",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "lillia",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "orianna",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "kaisa",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "braum",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "ornn",
+              "order": 1
+            },
+            {
+              "champion": "corki",
+              "order": 2
+            },
+            {
+              "champion": "rumble",
+              "order": 3
+            },
+            {
+              "champion": "hwei",
+              "order": 4
+            },
+            {
+              "champion": "gragas",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:24",
+            "firstTower": "12:24",
+            "firstDragon": {
+              "time": "05:12",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:18",
+              "13:42",
+              "18:54"
+            ],
+            "heralds": [
+              "09:36"
+            ],
+            "barons": [
+              "26:24"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:30"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:54"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:18"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:18"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "baron-pit",
+              "minute": 14
+            },
+            {
+              "spot": "river-bot",
+              "minute": 11
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 8
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 15
+            },
+            {
+              "spot": "wolves",
+              "minute": 5
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 12
+            },
+            {
+              "spot": "wolves",
+              "minute": 14
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 12
+            }
+          ],
+          "result": "win",
+          "duration": "27:06",
+          "id": "HBK-S2-G3"
+        }
+      ]
+    },
+    {
+      "id": "HBK-S3",
+      "teamId": "HBK",
+      "opponentId": "C9",
+      "date": "2026-12-25",
+      "patch": "26.1",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "HBK-S3",
+          "gameNumber": 1,
+          "patch": "26.1",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gwen",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "gragas",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "yone",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "ashe",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "lulu",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "nautilus",
+              "order": 1
+            },
+            {
+              "champion": "ksante",
+              "order": 2
+            },
+            {
+              "champion": "kaisa",
+              "order": 3
+            },
+            {
+              "champion": "renekton",
+              "order": 4
+            },
+            {
+              "champion": "nidalee",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "05:54",
+            "firstTower": "11:24",
+            "firstDragon": {
+              "time": "04:42",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:30",
+              "11:36",
+              "18:24"
+            ],
+            "heralds": [
+              "08:42"
+            ],
+            "barons": [],
+            "firstMove": "herald"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:42"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:30"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:18"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-bot",
+              "minute": 3
+            },
+            {
+              "spot": "red-buff",
+              "minute": 12
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 10
+            },
+            {
+              "spot": "river-top",
+              "minute": 18
+            },
+            {
+              "spot": "red-buff",
+              "minute": 11
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 4
+            },
+            {
+              "spot": "river-bot",
+              "minute": 9
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 3
+            }
+          ],
+          "result": "loss",
+          "duration": "36:54",
+          "id": "HBK-S3-G1"
+        },
+        {
+          "seriesId": "HBK-S3",
+          "gameNumber": 2,
+          "patch": "26.1",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "ornn",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "lillia",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "azir",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "aphelios",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "alistar",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "braum",
+              "order": 1
+            },
+            {
+              "champion": "jarvan",
+              "order": 2
+            },
+            {
+              "champion": "xin",
+              "order": 3
+            },
+            {
+              "champion": "gnar",
+              "order": 4
+            },
+            {
+              "champion": "vi",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "04:30",
+            "firstTower": "09:24",
+            "firstDragon": {
+              "time": "06:06",
+              "type": "infernal"
+            },
+            "dragons": [
+              "06:48",
+              "11:36",
+              "18:36"
+            ],
+            "heralds": [
+              "09:12"
+            ],
+            "barons": [
+              "26:12"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "red-buff",
+              "time": "02:00"
+            },
+            {
+              "order": 2,
+              "camp": "raptors",
+              "time": "02:36"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:24"
+            },
+            {
+              "order": 4,
+              "camp": "blue-buff",
+              "time": "04:36"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "herald-pit",
+              "minute": 3
+            },
+            {
+              "spot": "river-bot",
+              "minute": 9
+            },
+            {
+              "spot": "red-buff",
+              "minute": 14
+            },
+            {
+              "spot": "river-top",
+              "minute": 3
+            },
+            {
+              "spot": "river-bot",
+              "minute": 19
+            },
+            {
+              "spot": "river-top",
+              "minute": 7
+            },
+            {
+              "spot": "herald-pit",
+              "minute": 12
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 7
+            }
+          ],
+          "result": "loss",
+          "duration": "28:30",
+          "id": "HBK-S3-G2"
+        },
+        {
+          "seriesId": "HBK-S3",
+          "gameNumber": 3,
+          "patch": "26.1",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gnar",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "sejuani",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "hwei",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "jinx",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "rell",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "renekton",
+              "order": 1
+            },
+            {
+              "champion": "ezreal",
+              "order": 2
+            },
+            {
+              "champion": "vi",
+              "order": 3
+            },
+            {
+              "champion": "karma",
+              "order": 4
+            },
+            {
+              "champion": "syndra",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:06",
+            "firstTower": "13:24",
+            "firstDragon": {
+              "time": "07:24",
+              "type": "infernal"
+            },
+            "dragons": [
+              "07:06",
+              "11:42",
+              "18:42"
+            ],
+            "heralds": [
+              "09:36"
+            ],
+            "barons": [
+              "27:06"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:36"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:18"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:36"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:18"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "herald-pit",
+              "minute": 7
+            },
+            {
+              "spot": "river-top",
+              "minute": 15
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 1
+            },
+            {
+              "spot": "red-buff",
+              "minute": 7
+            },
+            {
+              "spot": "river-top",
+              "minute": 13
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 3
+            },
+            {
+              "spot": "river-top",
+              "minute": 4
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 12
+            }
+          ],
+          "result": "loss",
+          "duration": "33:54",
+          "id": "HBK-S3-G3"
+        }
+      ]
+    },
+    {
+      "id": "HBK-S4",
+      "teamId": "HBK",
+      "opponentId": "C9",
+      "date": "2026-10-31",
+      "patch": "26.2",
+      "format": "Bo3",
+      "games": [
+        {
+          "seriesId": "HBK-S4",
+          "gameNumber": 1,
+          "patch": "26.2",
+          "side": "red",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gwen",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "xin",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "yone",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "sivir",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "maokai",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "azir",
+              "order": 1
+            },
+            {
+              "champion": "renekton",
+              "order": 2
+            },
+            {
+              "champion": "aatrox",
+              "order": 3
+            },
+            {
+              "champion": "vi",
+              "order": 4
+            },
+            {
+              "champion": "sejuani",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "02:18",
+            "firstTower": "12:06",
+            "firstDragon": {
+              "time": "07:00",
+              "type": "mountain"
+            },
+            "dragons": [
+              "06:42",
+              "12:42",
+              "18:30"
+            ],
+            "heralds": [
+              "08:36"
+            ],
+            "barons": [
+              "26:12"
+            ],
+            "firstMove": "dragon"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:48"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:18"
+            },
+            {
+              "order": 3,
+              "camp": "wolves",
+              "time": "03:36"
+            },
+            {
+              "order": 4,
+              "camp": "raptors",
+              "time": "04:48"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "red-buff",
+              "minute": 20
+            },
+            {
+              "spot": "red-buff",
+              "minute": 14
+            },
+            {
+              "spot": "wolves",
+              "minute": 10
+            },
+            {
+              "spot": "dragon-pit",
+              "minute": 4
+            },
+            {
+              "spot": "river-top",
+              "minute": 5
+            },
+            {
+              "spot": "wolves",
+              "minute": 14
+            },
+            {
+              "spot": "red-buff",
+              "minute": 10
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 19
+            }
+          ],
+          "result": "loss",
+          "duration": "27:12",
+          "id": "HBK-S4-G1"
+        },
+        {
+          "seriesId": "HBK-S4",
+          "gameNumber": 2,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "jax",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "nidalee",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "ryze",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "xayah",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "alistar",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "kalista",
+              "order": 1
+            },
+            {
+              "champion": "renekton",
+              "order": 2
+            },
+            {
+              "champion": "ksante",
+              "order": 3
+            },
+            {
+              "champion": "gnar",
+              "order": 4
+            },
+            {
+              "champion": "ivern",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "02:24",
+            "firstTower": "12:00",
+            "firstDragon": {
+              "time": "04:48",
+              "type": "mountain"
+            },
+            "dragons": [
+              "07:36",
+              "12:54",
+              "18:54"
+            ],
+            "heralds": [
+              "09:54"
+            ],
+            "barons": [
+              "21:48"
+            ],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:24"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:48"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:06"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "dragon-pit",
+              "minute": 16
+            },
+            {
+              "spot": "wolves",
+              "minute": 5
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 20
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 4
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 7
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 4
+            },
+            {
+              "spot": "river-bot",
+              "minute": 16
+            },
+            {
+              "spot": "river-top",
+              "minute": 4
+            }
+          ],
+          "result": "loss",
+          "duration": "33:30",
+          "id": "HBK-S4-G2"
+        },
+        {
+          "seriesId": "HBK-S4",
+          "gameNumber": 3,
+          "patch": "26.2",
+          "side": "blue",
+          "picks": [
+            {
+              "role": "TOP",
+              "champion": "gnar",
+              "player": "mako",
+              "playerName": "Mako"
+            },
+            {
+              "role": "JNG",
+              "champion": "ivern",
+              "player": "dune",
+              "playerName": "Dune"
+            },
+            {
+              "role": "MID",
+              "champion": "ahri",
+              "player": "cruz",
+              "playerName": "Cruz"
+            },
+            {
+              "role": "BOT",
+              "champion": "kalista",
+              "player": "iris",
+              "playerName": "Iris"
+            },
+            {
+              "role": "SUP",
+              "champion": "nautilus",
+              "player": "sable",
+              "playerName": "Sable"
+            }
+          ],
+          "bans": [
+            {
+              "champion": "taliyah",
+              "order": 1
+            },
+            {
+              "champion": "ashe",
+              "order": 2
+            },
+            {
+              "champion": "vi",
+              "order": 3
+            },
+            {
+              "champion": "renekton",
+              "order": 4
+            },
+            {
+              "champion": "wukong",
+              "order": 5
+            }
+          ],
+          "objectives": {
+            "firstBlood": "03:42",
+            "firstTower": "14:00",
+            "firstDragon": {
+              "time": "06:36",
+              "type": "mountain"
+            },
+            "dragons": [
+              "07:18",
+              "12:48",
+              "18:42"
+            ],
+            "heralds": [
+              "09:30"
+            ],
+            "barons": [],
+            "firstMove": "tower"
+          },
+          "junglePath": [
+            {
+              "order": 1,
+              "camp": "blue-buff",
+              "time": "01:54"
+            },
+            {
+              "order": 2,
+              "camp": "gromp",
+              "time": "02:36"
+            },
+            {
+              "order": 3,
+              "camp": "raptors",
+              "time": "03:54"
+            },
+            {
+              "order": 4,
+              "camp": "wolves",
+              "time": "04:42"
+            }
+          ],
+          "wards": [
+            {
+              "spot": "river-bot",
+              "minute": 14
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 1
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 5
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 19
+            },
+            {
+              "spot": "wolves",
+              "minute": 7
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 2
+            },
+            {
+              "spot": "blue-buff",
+              "minute": 7
+            },
+            {
+              "spot": "baron-pit",
+              "minute": 17
+            }
+          ],
+          "result": "loss",
+          "duration": "30:12",
+          "id": "HBK-S4-G3"
+        }
+      ]
+    }
+  ]
+}
