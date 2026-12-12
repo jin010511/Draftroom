@@ -17,10 +17,11 @@ macro clock that turns objective timings and jungle routes into the first ten mi
 
 ## Links
 
-- **Code repository:** `<PUBLIC REPO URL>` (MIT)
-- **Working demo:** `<DEMO URL>` — for example `https://<user>.github.io/<repo>/`
-- **Demo video (≤3 min, YouTube):** `<YOUTUBE URL>`
-- **Bonus — AI workflow story:** `<JUNIE CLIP OR CASE STUDY URL>` (optional)
+- **Code repository:** <https://github.com/jin010511/Draftroom> (MIT at the root)
+- **Working demo:** <https://jin010511.github.io/Draftroom/> — until GitHub Pages is switched on, the
+  same files are served at <https://raw.githack.com/jin010511/Draftroom/main/index.html>
+- **Demo video (≤3 min, YouTube):** `<YOUTUBE URL>` — storyboard and narration in `docs/VIDEO-PLAN.md`
+- **Bonus — AI workflow story:** `<JUNIE CLIP OR CASE STUDY URL>` (optional; see `docs/TOOLING.md`)
 
 ## Category
 
@@ -112,8 +113,8 @@ hosting).
 | Field | Value |
 | --- | --- |
 | Category | Category 2 (LoL) |
-| Code repository | `<PUBLIC REPO URL>` — MIT at the root |
-| Working project | `<DEMO URL>` |
+| Code repository | <https://github.com/jin010511/Draftroom> — MIT at the root |
+| Working project | <https://jin010511.github.io/Draftroom/> (Pages pending) or the raw.githack link above |
 | Text description | The "What it does" and "How we built it" blocks |
 | Methodology write-up | `docs/METHODOLOGY.md` (paste as-is or link) |
 | Tooling explanation | The table in `docs/TOOLING.md` — update "status" with what you actually ran |

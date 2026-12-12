@@ -1,9 +1,9 @@
 # JetBrains tooling
 
-The rules require the project to be built with at least one JetBrains tool (a JetBrains IDE,
-JetBrains Air, or the Junie coding agent) and ask for a short explanation of which tool did what.
-This file records that, and separates what is prepared in the repository from what the entrant still
-has to do on their own machine.
+The rules require the project to be built with at least one JetBrains tool (JetBrains IDE, JetBrains
+Air, or the Junie coding agent) and a short statement of which tool did what. This file records the
+configuration that is in the repository, what has actually been run, and what an honest tooling
+statement can say today.
 
 ## Prepared in this repository
 
@@ -20,41 +20,66 @@ has to do on their own machine.
 The hackathon's submission guidance explicitly encourages committing `.idea` and `.junie` folders as
 supporting evidence, which is why they are in the repository rather than ignored.
 
-## Which tool did what — the plan, and what is true today
+## What has actually been run — 2026-12-12
 
-| Work | JetBrains tool | Status |
+| Work | Tool | Status |
 | --- | --- | --- |
-| Open the project, index the ES modules and JSON | WebStorm (or IntelliJ IDEA Ultimate) | Configured, not yet opened here |
-| Keep JavaScript level and module resolution consistent | WebStorm inspections | Configured |
-| Serve the site for the demo | Run configuration `static_server` | Configured |
-| Draft the scouting rules and the model with an agent | Junie, with `.junie/guidelines.md` | Guidelines written; no Junie session recorded yet |
-| Review changes side by side with the code | JetBrains Air | Not used yet |
+| Browsing the code, editing `styles.css`, running the suites | shell / no JetBrains tool | Done — **not** a JetBrains claim |
+| Junie CLI installed and executed on the project folder | **Junie CLI 26.12.1 (4289.3)**, Linux amd64, official release zip (`sha256 018b8d40…c9a6b`) | Installed; `--version`, `--help` and the onboarding screens ran. A non-interactive run stopped at `Cannot find authorization.` — **no agent task and no diff yet** |
+| JetBrains Air in a browser (`air.jetbrains.cloud`) | JetBrains Air (web) | Account sign-in succeeded (JetBrains account `@jin010511`, e-mail confirmation code), then `air.jetbrains.cloud/org-forbidden`: the account has no Air organization seat. **No Air session yet** |
+| WebStorm / IntelliJ IDEA locally | — | Not possible: the entrant has no computer (iPhone only) |
 
-**Honest statement.** This project was built in a workspace without WebStorm, JetBrains Air or Junie,
-so no JetBrains session exists yet. The configuration and the Junie guidelines are ready so that the
-tooling story can be produced in about ten minutes before submission, which is exactly what the
-entrant checklist in `docs/USER-ACTIONS.md` describes. Do not submit a tooling claim that was not
-actually done: the rules ask which tools you used, and a reviewer can tell the difference between a
-committed `.idea` folder and a screen recording of a real session.
+The entrant's JetBrains account is the student account (`Educational Pack`, valid to 2027-12-11). The
+hackathon's *trial codes* bring one All Products Pack licence and one AI Ultimate code; the AI Ultimate
+code cannot be activated on a student licence alone, and the All Products Pack code has not been
+redeemed yet.
 
-## The ten-minute evidence session
+**Honest statement for the submission (use this until the evidence exists).**
 
-1. Register on Devpost and claim the JetBrains trial codes from the registration email (one All
-   Products Pack, one AI Ultimate; 5 business days, while supplies last; student licences are not
-   valid).
-2. Install WebStorm, activate the All Products Pack code, and open this folder. Wait for indexing.
-3. Run `static_server` from the run configuration and open <http://127.0.0.1:8080/>.
-4. Open `.junie/guidelines.md` in the editor, then ask Junie for one real change, for example:
-   *"Add a `SUP` champion to the pool that is missing from the catalogue and update the tests if the
-   count assertion breaks; explain the change before editing."*
-5. Accept or reject the change; keep the diff view visible.
-6. Record 20–40 seconds of screen: the project tree, the run configuration starting the server, a
-   Junie prompt and its diff. This clip can be the bonus "Best AI-Powered Workflow Story" entry.
-7. Screenshot the WebStorm window with the project open for the submission gallery, and note in the
-   submission text which tool did which task.
+> Draftroom is configured as a WebStorm project: `.idea/` declares the web module and the JavaScript
+> level, and the `static_server` run configuration serves the site. Junie reads `.junie/guidelines.md`.
+> The code itself was produced in a workspace without a JetBrains IDE, so the tooling work is being
+> captured now (Junie CLI on the project folder) and this paragraph will be replaced with what that
+> session actually did.
+
+Do not submit a tooling claim that was not performed. A reviewer can tell a committed `.idea` folder
+from a screen recording of a real session, and the rules ask which tool did which task.
+
+## How to produce the evidence — three routes, in order of cost
+
+### Route A — Junie CLI on any machine with a browser (works with no IDE install)
+
+1. `curl -fsSL https://junie.jetbrains.com/install.sh | bash` (Linux/macOS) or
+   `npm install -g @jetbrains/junie` — needs `unzip` on Linux.
+2. `cd <this folder>` and run `junie`. Choose **Continue with JetBrains AI (individual, free tier
+   included)**. The browser sign-in has to happen on the *same* machine as the CLI, because the login
+   callback returns to `localhost`.
+3. Ask one real change, for example: *"Add a `SUP` champion that is missing from the catalogue and fix
+   the count assertion in the tests; explain the change before editing."*
+4. Accept or reject the diff and keep the session. `/remote` mirrors the session in a browser tab if a
+   second screen helps.
+
+### Route B — Air in the browser
+
+`air.jetbrains.cloud` → sign in → open `jin010511/Draftroom` in a cloud environment → run Junie there.
+This is the only route that works from a phone, and it needs Air web access for the account (currently
+`org-forbidden`; JetBrains is rolling web access out).
+
+### Route C — redeem the hackathon codes, then WebStorm on someone else's computer
+
+Redeem the All Products Pack code from the registration e-mail on the JetBrains account, then redeem the
+AI Ultimate code (it needs a non-student licence to activate), install WebStorm, open this folder, run
+`static_server`, and record the Junie session.
+
+## What the evidence should contain
+
+- A screenshot of the tool with this project open (project tree + the page served by `static_server`).
+- The Junie prompt, its plan, and the diff, either as a screen clip (20–40 s, also usable for the bonus
+  "Best AI-Powered Workflow Story") or as a saved session log under `.junie/`.
+- One or two sentences in the submission text naming the tool and the task it did.
 
 ## What not to say
 
-- Do not claim Junie wrote the draft engine, the model or the dataset unless it did.
+- Do not claim Junie wrote the draft engine, the model or the dataset.
 - Do not claim the `.idea` folder alone means the project was developed in WebStorm.
 - Do not use GRID branding or data unless the GRID feed was actually used.

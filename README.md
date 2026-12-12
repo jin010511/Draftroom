@@ -10,6 +10,10 @@ Scouting & Draft Management**.
 Riot Games' property, used only to identify champions; there is no Riot artwork and the project is
 not endorsed by Riot Games.
 
+**Look.** A light console: off-white surfaces, one point colour (`#06AED4`) and a three-state alert
+scale — danger `#D92D20`, caution `#F79009`, healthy `#12B76A` — each with a darkened `-ink` variant so
+the text stays readable on white.
+
 ## Why
 
 A coach's week is spreadsheets: one tab for the opponent's pick/ban history, one for first-objective
@@ -41,6 +45,10 @@ python3 -m http.server 8080
 
 On a phone the layout stacks; the draft board, pool and scout tables all remain usable.
 
+**Live:** <https://jin010511.github.io/Draftroom/> once GitHub Pages is enabled on the repository, or
+<https://raw.githack.com/jin010511/Draftroom/main/index.html>, which serves the same files straight
+from GitHub.
+
 ## Build the sample dataset again
 
 ```shell
@@ -58,8 +66,9 @@ node --test "tests/*.test.mjs"       # 32 tests: draft engine, win model, scouti
 python3 -m pytest tests/test_static.py -q   # 9 bundle, dataset and HTTP checks
 ```
 
-Results on 2026-12-11: Node 32/32 pass; pytest 9 passed; headless Chromium render with no console
-errors (`python3 tools/screenshots.py`, images in `screenshots/`).
+Results on 2026-12-12 (light theme): Node 32/32 pass; pytest 9 passed; the page rendered in a real
+browser with no console errors. Screenshots in `screenshots/` were re-captured on the light theme;
+`docs/VIDEO-PLAN.md` is the storyboard and narration script for the demo video.
 
 ## JetBrains tooling
 
@@ -73,9 +82,10 @@ coding agent:
 - `docs/TOOLING.md` records which JetBrains tool did what, and exactly what evidence still has to be
   captured by the entrant (the rules encourage committing `.idea`/`.junie` as evidence).
 
-**Honest note:** the files above are prepared, but this workspace could not run WebStorm or Junie, so
-no screenshot or session log from them exists yet. `docs/USER-ACTIONS.md` lists the ten-minute step
-that produces that evidence before submission.
+**Honest note:** the files above are prepared, and the Junie CLI was installed and run against this
+folder, but no authenticated Junie session exists yet, and JetBrains Air in a browser answered
+`org-forbidden` for this account. `docs/TOOLING.md` records exactly what ran, what did not, and the
+three routes that produce the evidence — the submission must not claim more than that.
 
 ## Layout
 
@@ -91,7 +101,7 @@ data/sample_matches.json      generated sample dataset
 tools/make_sample_data.mjs    the seeded generator
 tools/screenshots.py          Chromium render + screenshots
 tests/                        Node and pytest suites
-docs/                         methodology, tooling, demo script, user actions, GRID mapping
+docs/                         methodology, tooling, demo script, video plan, user actions, GRID mapping
 ```
 
 ## Limits, stated plainly
