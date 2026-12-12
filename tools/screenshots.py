@@ -45,7 +45,16 @@ def main() -> int:
     errors: list[str] = []
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch()
+            browser = None
+            for name in ("chromium", "firefox"):
+                try:
+                    browser = getattr(p, name).launch()
+                    print(f"browser: {name}")
+                    break
+                except Exception as exc:
+                    print(f"{name} unavailable: {exc}".splitlines()[0])
+            if browser is None:
+                raise SystemExit("no browser available")
             page = browser.new_page(viewport={"width": 1500, "height": 1000})
             page.on("console", lambda message: message.type == "error" and errors.append(message.text))
             page.on("pageerror", lambda error: errors.append(str(error)))
