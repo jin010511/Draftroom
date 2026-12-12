@@ -278,7 +278,7 @@ function renderCenter() {
     ${impact ? `<p class="impact ${impact.direction}">Last pick ${impact.text}</p>` : ""}
     <details class="breakdown" ${game.actions.length ? "open" : ""}>
       <summary>Why the number moved</summary>
-      <ul>${contributions || "<li>No completed picks yet.</li>"}</ul>
+      <ul>${contributions || `<li>${game.actions.length ? "A pick on one side only — the model names contributions once both sides have picks." : "No completed picks yet."}</li>`}</ul>
     </details>
     <div class="center-actions">
       <button type="button" class="button" id="undo-action" ${game.actions.length ? "" : "disabled"}>Undo</button>
