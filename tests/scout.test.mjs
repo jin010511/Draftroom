@@ -77,6 +77,74 @@ test("champion pick rates count games and series", () => {
   }
 });
 
+function comparisonDataset(kind) {
+  const pick = (champion, championName = champion) => ({ champion, championName });
+  const game = (picks, bans = []) => ({
+    result: "win",
+    picks: picks.map((name) => name === null ? { champion: null } : pick(name)),
+    bans: bans.map((name) => pick(name)),
+  });
+  return {
+    meta: { dataset: kind },
+    series: [
+      { id: "ours", teamId: "ours", games: [
+        game(["Alpha", "Shared", "Low", null], ["Theirs"]),
+        game(["Alpha", "Shared"]),
+        game(["Alpha"]),
+      ] },
+      { id: "theirs", teamId: "theirs", games: [
+        game(["Shared", "Low", "Theirs"], ["Alpha"]),
+        game(["Shared", "Theirs"], ["Alpha"]),
+      ] },
+    ],
+  };
+}
+
+for (const kind of ["synthetic", "grid"]) {
+  test(`pool comparison preserves denominators, bans and one-sided picks (${kind})`, () => {
+    const rows = scout.comparePools(comparisonDataset(kind), "ours", "theirs");
+    const shared = rows.find((row) => row.champion === "Shared");
+    assert.deepEqual(shared, {
+      champion: "Shared", name: "Shared",
+      our: { picks: 2, games: 3, rate: 66.7, bans: 0 },
+      their: { picks: 2, games: 2, rate: 100, bans: 0 },
+      delta: 66.7 - 100,
+    });
+    const alpha = rows.find((row) => row.champion === "Alpha");
+    assert.deepEqual(alpha.their, { picks: 0, games: 2, rate: 0, bans: 2 });
+    const theirs = rows.find((row) => row.champion === "Theirs");
+    assert.deepEqual(theirs.our, { picks: 0, games: 3, rate: 0, bans: 1 });
+    assert.ok(!rows.some((row) => !row.name));
+  });
+
+  test(`pool comparison sorts absolute differences then combined picks (${kind})`, () => {
+    const rows = scout.comparePools(comparisonDataset(kind), "ours", "theirs");
+    assert.deepEqual(rows.map((row) => row.champion), ["Alpha", "Theirs", "Shared", "Low"]);
+    assert.deepEqual(rows.map((row) => row.delta), [100, -100, 66.7 - 100, 33.3 - 50]);
+  });
+}
+
+test("pool comparison retains the available team's denominator when the other has no games", () => {
+  const rows = scout.comparePools(comparisonDataset("grid"), "missing", "theirs");
+  assert.ok(rows.length);
+  assert.deepEqual(rows[0].our, { picks: 0, games: 0, rate: 0, bans: 0 });
+  assert.equal(rows[0].their.games, 2);
+  assert.deepEqual(scout.comparePools(comparisonDataset("grid"), "missing", "also-missing"), []);
+});
+
+test("pool comparison agrees with the committed sample's champion rates", () => {
+  const rows = scout.comparePools(dataset, "MER", "NWV");
+  for (const [teamId, side] of [["MER", "our"], ["NWV", "their"]]) {
+    const rates = new Map(scout.championRates(dataset, teamId).map((entry) => [entry.champion, entry]));
+    assert.equal(rows.reduce((sum, row) => sum + row[side].picks, 0), gamesOf(teamId).length * 5);
+    for (const row of rows) {
+      assert.equal(row[side].games, gamesOf(teamId).length);
+      assert.equal(row[side].picks, rates.get(row.champion)?.count || 0);
+      assert.equal(row[side].rate, rates.get(row.champion)?.rate || 0);
+    }
+  }
+});
+
 test("a scouting profile reports its sample", () => {
   const profile = scout.scoutTeam(dataset, "MER");
   assert.equal(profile.games, 12);

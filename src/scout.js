@@ -107,7 +107,31 @@ export function championRates(dataset, teamId, options = {}) {
       seriesTotal: allSeries.size,
       seriesRate: rate(entry.series.size, allSeries.size),
     }))
-    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+    .sort((a, b) => b.count - a.count || (a.name || "").localeCompare(b.name || ""));
+}
+
+/** Compare the picked champions of two teams, keeping each team's sample size. */
+export function comparePools(dataset, teamId, otherTeamId) {
+  const teams = [teamId, otherTeamId].map((id) => ({
+    games: teamGames(dataset, id).length,
+    picks: new Map(championRates(dataset, id).map((entry) => [entry.champion, entry])),
+    bans: new Map(championRates(dataset, id, { kind: "ban" }).map((entry) => [entry.champion, entry.count])),
+  }));
+  const champions = new Set(teams.flatMap((team) => [...team.picks.keys()]));
+  const rows = [];
+  for (const champion of champions) {
+    const name = teams[0].picks.get(champion)?.name || teams[1].picks.get(champion)?.name;
+    if (!name) continue;
+    const sides = teams.map((team) => {
+      const pick = team.picks.get(champion);
+      return { picks: pick?.count || 0, games: team.games, rate: pick?.rate || 0, bans: team.bans.get(champion) || 0 };
+    });
+    rows.push({ champion, name, our: sides[0], their: sides[1], delta: sides[0].rate - sides[1].rate });
+  }
+  return rows.sort((a, b) =>
+    Math.round(Math.abs(b.delta) * 10) - Math.round(Math.abs(a.delta) * 10) ||
+    b.our.picks + b.their.picks - a.our.picks - a.their.picks,
+  );
 }
 
 /** Everything a coach wants about one opponent, in one object. */

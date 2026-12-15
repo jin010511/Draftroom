@@ -22,9 +22,11 @@ import {
 } from "./draft.js";
 import { earlyGameScript, MAP_SPOTS } from "./map.js";
 import {
+  comparePools,
   recommendations,
   scoutTeam,
   scoutingReport,
+  teamGames,
 } from "./scout.js";
 import { evaluateDraft } from "./winprob.js";
 
@@ -576,6 +578,15 @@ function renderScout() {
         <td class="${entry.delta >= 0 ? "pos" : "neg"}">${entry.delta > 0 ? "+" : ""}${entry.delta} pp</td>
       </tr>`)
     .join("");
+  const ourGames = teamGames(state.dataset, state.dataset.ourTeam.id).length;
+  const comparison = ourGames && scout.games ? comparePools(state.dataset, state.dataset.ourTeam.id, state.opponent)
+    .slice(0, 8).map((entry) => `
+      <tr>
+        <td>${escapeHtml(entry.name)}</td>
+        <td>${entry.our.rate}% <span class="row-note">${entry.our.picks}/${entry.our.games} · ${entry.our.bans} bans</span></td>
+        <td>${entry.their.rate}% <span class="row-note">${entry.their.picks}/${entry.their.games} · ${entry.their.bans} bans</span></td>
+        <td class="${entry.delta > 0 ? "pos" : entry.delta < 0 ? "neg" : ""}">${entry.delta > 0 ? "+" : ""}${entry.delta.toFixed(1)} pp</td>
+      </tr>`).join("") : "";
   const namedPlayers = scout.players.filter((player) => player.name);
   const pools = namedPlayers.map((player) => `
     <article class="mini-card">
@@ -625,6 +636,14 @@ function renderScout() {
           <thead><tr><th scope="col">Champion</th><th scope="col">With</th><th scope="col">Without</th><th scope="col">Δ</th></tr></thead>
           <tbody>${fearless || '<tr><td colspan="4">Not enough games.</td></tr>'}</tbody>
         </table>
+      </article>
+      <article class="panel">
+        <h3>Head-to-head pools</h3>
+        ${ourGames && scout.games ? `
+          <table class="data-table">
+            <thead><tr><th scope="col">Champion</th><th scope="col">Us</th><th scope="col">Them</th><th scope="col">Difference</th></tr></thead>
+            <tbody>${comparison || '<tr><td colspan="4">No picks.</td></tr>'}</tbody>
+          </table>` : '<p class="hint">Both teams need games in this dataset to compare pools.</p>'}
       </article>
       <article class="panel">
         <h3>Player pools</h3>

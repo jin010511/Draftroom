@@ -3,6 +3,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
+import { comparePools } from "../src/scout.js";
 import { buildDataset, isoDurationToSeconds, parseFeed, toDatasetSeries } from "../tools/grid_import.mjs";
 
 const BLUE = { id: "100", name: "Blue Five" };
@@ -138,6 +139,15 @@ test("the dataset counts series and games once, not once per side", async () => 
   assert.equal(dataset.ourTeam.id, BLUE.id);
   assert.deepEqual(dataset.teams.map((team) => team.id), [RED.id]);
   assert.match(dataset.meta.note, /not redistributed/);
+  const pools = comparePools(dataset, BLUE.id, RED.id);
+  assert.equal(pools.length, 10);
+  assert.deepEqual(pools.find((row) => row.name === "Ahri"), {
+    champion: "ahri", name: "Ahri",
+    our: { picks: 1, games: 1, rate: 100, bans: 0 },
+    their: { picks: 0, games: 1, rate: 0, bans: 0 },
+    delta: 100,
+  });
+  assert.equal(pools.find((row) => row.name === "Jinx").their.picks, 1);
 });
 
 test("a feed with no played games yields nothing to import", async () => {
