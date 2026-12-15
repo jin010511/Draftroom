@@ -39,8 +39,8 @@ export function teamGames(dataset, teamId) {
         picks: game.picks,
         bans: game.bans,
         objectives: game.objectives,
-        junglePath: game.junglePath,
-        wards: game.wards,
+        junglePath: game.junglePath || [],
+        wards: game.wards || [],
         durationSec: clockToSeconds(game.duration),
       });
     }
@@ -75,7 +75,7 @@ export function championRates(dataset, teamId, options = {}) {
     for (const entry of entries) {
       const current = counts.get(entry.champion) || {
         champion: entry.champion,
-        name: championName(entry.champion),
+        name: entry.championName || championName(entry.champion),
         count: 0,
         wins: 0,
         roles: new Set(),
@@ -163,7 +163,12 @@ export function playerPools(dataset, teamId) {
         pools.set(key, { playerId: pick.player, name: pick.playerName, role: pick.role, games: games.length, picks: new Map(), wins: 0 });
       }
       const entry = pools.get(key);
-      const champion = entry.picks.get(pick.champion) || { champion: pick.champion, name: championName(pick.champion), count: 0, wins: 0 };
+      const champion = entry.picks.get(pick.champion) || {
+        champion: pick.champion,
+        name: pick.championName || championName(pick.champion),
+        count: 0,
+        wins: 0,
+      };
       champion.count += 1;
       if (game.win) champion.wins += 1;
       entry.picks.set(pick.champion, champion);
@@ -239,7 +244,9 @@ export function objectiveProfile(dataset, teamId, games = teamGames(dataset, tea
     },
     herald: { median: clock(median(times((game) => game.objectives.heralds?.[0]))), values: times((game) => game.objectives.heralds?.[0]) },
     baron: { median: clock(median(barons)), values: barons, gamesWithBaron: barons.length },
-    firstMove: Object.entries(moveCounts).map(([move, count]) => ({ move, count, rate: rate(count, games.length) })),
+    firstMove: Object.entries(moveCounts)
+      .filter(([, count]) => count > 0)
+      .map(([move, count]) => ({ move, count, rate: rate(count, games.length) })),
     duration: { median: clock(median(games.map((game) => game.durationSec).filter(Boolean))), values: games.map((game) => game.durationSec).filter(Boolean) },
   };
 }
@@ -247,15 +254,18 @@ export function objectiveProfile(dataset, teamId, games = teamGames(dataset, tea
 /** The jungler's first camps and where the first gank tends to land. */
 export function pathingProfile(dataset, teamId, games = teamGames(dataset, teamId)) {
   const entries = new Map();
+  let withRoutes = 0;
   for (const game of games) {
+    if (!game.junglePath?.length) continue;
+    withRoutes += 1;
     const key = game.junglePath.map((step) => step.camp).slice(0, 3).join(" → ");
     const current = entries.get(key) || { route: key, count: 0, firstCamp: game.junglePath[0]?.camp || "", games: 0 };
     current.count += 1;
     entries.set(key, current);
   }
   for (const entry of entries.values()) {
-    entry.games = games.length;
-    entry.rate = rate(entry.count, games.length);
+    entry.games = withRoutes;
+    entry.rate = rate(entry.count, withRoutes);
   }
   return [...entries.values()].sort((a, b) => b.count - a.count);
 }
@@ -333,13 +343,13 @@ export function recommendations(dataset, teamId, ourSide = "blue") {
     out.push({
       id: "objectives",
       title: `Contest the first dragon around ${objective.firstDragon.median}`,
-      detail: `Their first dragon lands at ${objective.firstDragon.median} (median over ${objective.firstDragon.values.length} games) and they move to ${objective.firstMove[0]?.move || "objectives"} first ${objective.firstMove[0]?.rate || 0}% of the time. Set your first recall and ward timing for that clock.`,
+      detail: `Their first dragon lands at ${objective.firstDragon.median} (median over ${objective.firstDragon.values.length} games).${objective.firstMove.length ? ` They move to ${objective.firstMove[0]?.move || "objectives"} first ${objective.firstMove[0]?.rate || 0}% of the time.` : ""} Set your first recall and ward timing for that clock.`,
       evidence: `${objective.firstDragon.values.length} first dragons, median ${objective.firstDragon.median}`,
       confidence: objective.firstDragon.values.length >= 8 ? "high" : "medium",
     });
   }
   const path = scout.pathing[0];
-  if (path) {
+  if (path && path.route && path.count >= 2) {
     out.push({
       id: "pathing",
       title: `Ward for a ${path.firstCamp} start`,
@@ -376,13 +386,14 @@ export function scoutingReport(dataset, teamId, ourSide = "blue") {
   const scout = scoutTeam(dataset, teamId);
   if (!scout) return "";
   const lines = [];
-  lines.push(`# Scouting report — ${scout.team.name} (${scout.team.region})`);
+  lines.push(`# Scouting report — ${scout.team.name}${scout.team.region ? ` (${scout.team.region})` : ""}`);
   lines.push("");
-  lines.push(`Sample: ${scout.games} games, ${scout.wins}–${scout.losses} (${scout.winRate}%), patches ${[...new Set(dataset.series.filter((series) => series.teamId === teamId).map((series) => series.patch))].join(", ")}.`);
+  lines.push(`Games: ${scout.games} games, ${scout.wins}–${scout.losses} (${scout.winRate}%), patches ${[...new Set(dataset.series.filter((series) => series.teamId === teamId).map((series) => series.patch))].join(", ")}.`);
   lines.push("");
   lines.push("## Repeated picks");
   for (const entry of scout.picks.slice(0, 6)) {
-    lines.push(`- **${entry.name}** — ${entry.series}/${entry.seriesTotal} series, ${entry.count}/${entry.games} games (${entry.rate}%), ${entry.winRate}% win rate, ${entry.players.join(", ")}`);
+    const players = entry.players.filter(Boolean);
+    lines.push(`- **${entry.name}** — ${entry.series}/${entry.seriesTotal} series, ${entry.count}/${entry.games} games (${entry.rate}%), ${entry.winRate}% win rate${players.length ? `, ${players.join(", ")}` : ""}`);
   }
   lines.push("");
   lines.push("## Bans they make");
@@ -405,15 +416,19 @@ export function scoutingReport(dataset, teamId, ourSide = "blue") {
   lines.push("## Objectives and pathing");
   lines.push(`- First dragon: ${scout.objectives.firstDragon.median} (median, ${scout.objectives.firstDragon.values.length} games)`);
   lines.push(`- First herald: ${scout.objectives.herald.median}; first baron: ${scout.objectives.baron.median}`);
-  lines.push(`- First move: ${scout.objectives.firstMove.map((entry) => `${entry.move} ${entry.rate}%`).join(", ")}`);
-  lines.push(`- Jungle route: ${scout.pathing[0]?.route || "—"} (${scout.pathing[0]?.rate || 0}%)`);
+  lines.push(`- First move: ${scout.objectives.firstMove.length ? scout.objectives.firstMove.map((entry) => `${entry.move} ${entry.rate}%`).join(", ") : "not in this feed"}`);
+  lines.push(`- Jungle route: ${scout.pathing[0]?.route ? `${scout.pathing[0].route} (${scout.pathing[0].rate}%)` : "not in this feed"}`);
   lines.push("");
   lines.push("## How to win");
   for (const item of recommendations(dataset, teamId, ourSide)) {
     lines.push(`- **${item.title}** — ${item.detail} _Evidence: ${item.evidence}._`);
   }
   lines.push("");
-  lines.push("_All figures come from the synthetic sample dataset in `data/sample_matches.json`. No GRID or Riot API data is used._");
+  lines.push(
+    dataset.meta?.dataset === "grid"
+      ? `_Source: ${dataset.meta.source}. ${dataset.meta.series} series, ${dataset.meta.games} games. Lane roles, jungle routes and ward spots are not published in the feed._`
+      : "_All figures come from the synthetic sample dataset in `data/sample_matches.json`. No GRID or Riot API data is used._",
+  );
   return lines.join("\n");
 }
 

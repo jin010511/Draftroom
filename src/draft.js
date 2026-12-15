@@ -1,7 +1,8 @@
 // The fearless draft engine. It owns the pick/ban order, the shrinking champion pool across
 // a series, and the validation that stops an illegal draft, so the UI and the analysis use
 // one set of rules.
-import { championById, ROLES } from "../data/champions.js";
+import { ROLES } from "../data/champions.js";
+import { lookupChampion } from "./registry.js";
 
 /** The professional draft order: 6 bans, 6 picks, 4 bans, 4 picks. */
 export const DRAFT_ORDER = [
@@ -113,7 +114,7 @@ export function assign(series, championId, role = null) {
   if (!expected) {
     return { ok: false, reason: "This game's draft is complete.", field: "draft" };
   }
-  const champion = championById(championId);
+  const champion = lookupChampion(championId);
   if (!champion) {
     return { ok: false, reason: "Choose a champion from the list.", field: "champion" };
   }
@@ -196,14 +197,14 @@ export function selectGame(series, index) {
 export function picksOf(game, side) {
   return game.actions
     .filter((action) => action.type === "pick" && action.side === side)
-    .map((action) => ({ ...action, championData: championById(action.champion) }));
+    .map((action) => ({ ...action, championData: lookupChampion(action.champion) }));
 }
 
 /** Bans for one side, with the champion objects. */
 export function bansOf(game, side) {
   return game.actions
     .filter((action) => action.type === "ban" && action.side === side)
-    .map((action) => ({ ...action, championData: championById(action.champion) }));
+    .map((action) => ({ ...action, championData: lookupChampion(action.champion) }));
 }
 
 /** A compact view of the series for the analysis and the export. */

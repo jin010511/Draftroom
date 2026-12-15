@@ -148,7 +148,7 @@ test("recommendations carry evidence and a confidence band", () => {
 test("the scouting report is complete markdown", () => {
   const report = scout.scoutingReport(dataset, "NWV", "red");
   assert.match(report, /^# Scouting report/);
-  assert.match(report, /Sample: 12 games/);
+  assert.match(report, /Games: 12 games/);
   assert.match(report, /## How to win/);
   assert.match(report, /No GRID or Riot API data/);
   assert.ok(report.split("\n").length > 25);

@@ -6,7 +6,8 @@
 // difference through a logistic curve. Every number it shows can be traced to a champion
 // rating, which is what a coach needs to argue with it. The weights are editorial; the tests
 // check the behaviour a coach expects (symmetry, monotonicity, bounded output).
-import { championById, matchupScore, ROLES } from "../data/champions.js";
+import { matchupScore, ROLES } from "../data/champions.js";
+import { lookupChampion, NEUTRAL_PROFILE } from "./registry.js";
 
 export const MODEL = {
   version: "1.0",
@@ -32,13 +33,16 @@ const ROLE_LABELS = { TOP: "top", JNG: "jungle", MID: "mid", BOT: "bot", SUP: "s
 function profile(picks) {
   const byRole = new Map();
   for (const pick of picks) {
-    const champion = championById(pick.champion);
+    const champion = lookupChampion(pick.champion);
     if (champion && pick.role && ROLES.includes(pick.role)) {
-      byRole.set(pick.role, champion);
+      // A champion the catalogue does not rate keeps its identity and takes the neutral profile,
+      // so the board still shows it and the result reports how many picks were unrated.
+      byRole.set(pick.role, champion.unrated ? { ...NEUTRAL_PROFILE, ...champion } : champion);
     }
   }
   const champions = [...byRole.values()];
   const sum = (field) => champions.reduce((total, champion) => total + champion[field], 0);
+  const unrated = champions.filter((champion) => champion.unrated).length;
   const ap = champions.filter((champion) => champion.damage === "AP").length;
   const ad = champions.filter((champion) => champion.damage === "AD").length;
   const physical = champions.filter((champion) => champion.damage === "mixed").length;
@@ -53,6 +57,7 @@ function profile(picks) {
     early: sum("early"),
     apShare: champions.length ? (ap + physical * 0.5) / champions.length : 0.5,
     count: champions.length,
+    unrated,
   };
 }
 
@@ -143,6 +148,7 @@ export function evaluateDraft(bluePicks = [], redPicks = []) {
     percent: Math.round(probability * 1000) / 10,
     favorite: probability >= 0.5 ? "blue" : "red",
     contributions: contributions.slice(0, 8),
+    unrated: blue.unrated + red.unrated,
     model: { version: MODEL.version, scale: MODEL.scale },
   };
 }
