@@ -21,10 +21,19 @@ size next to every claim.
 
 ### 1. One dataset, one shape
 
-`data/sample_matches.json` is the only data source. Each game has: series id, game number, patch,
-side, five picks with role and player, five bans, objective timings, a jungle opening and ward spots.
-The seeded generator (`tools/make_sample_data.mjs`) writes it, so the demo is repeatable and every
-number in the UI can be recomputed by hand from the file.
+Two datasets share one shape, and the console says which one is loaded.
+
+- `data/sample_matches.json` — the committed sample. Each game has: series id, game number, patch,
+  side, five picks with role and player, five bans, objective timings, a jungle opening and ward
+  spots. The seeded generator (`tools/make_sample_data.mjs`) writes it, so the demo is repeatable and
+  every number in the UI can be recomputed by hand from the file.
+- A dataset converted from the official GRID feed by `tools/grid_import.mjs` — the same game record,
+  filled from what the feed publishes (picks, bans, objective clocks, winner, duration, patch, and the
+  player behind each champion when the roster table is supplied). Fields the feed does not publish are
+  left empty, and every view that would have shown them says so.
+
+The converter is not a black box: `docs/GRID-IMPORT.md` lists each field's source event, and the run
+recorded there matched GRID's own `meta/games.csv` on 420 of 420 team-game winners.
 
 ### 2. The draft engine owns the rules
 
@@ -99,10 +108,16 @@ A ten-minute preparation loop:
 
 ## Validation performed
 
-- 32 Node tests over the draft engine, the win model, the scouting maths and the dataset.
+- 44 Node tests over the draft engine, the win model, the scouting maths, the dataset and the GRID
+  converter.
 - 9 pytest checks over the bundle, the dataset shape and a real HTTP serve.
-- A headless Chromium pass that drives the page (bans, a pick with a role, each tab) with zero
-  console errors.
+- A headless Chromium pass that drives the page (bans, a pick with a role, each tab) with zero console
+  errors, and a second pass that loads the converted 74-series GRID dataset, scouts an opponent,
+  drafts an unrated champion and exports a series — again with zero console errors, at 1440 px and
+  390 px (no horizontal overflow).
+- The GRID conversion was cross-checked against the feed's own metadata: winners 420/420, five picks
+  and five bans in every game, patch counts consistent.
 
-Not performed: a comparison against real match outcomes, because no real dataset is used. That is
-the first thing a follow-up would need, and `docs/GRID-IMPORT.md` describes the mapping.
+Not performed: a comparison of the model's probabilities against real match outcomes. The GRID path now
+makes that possible, and it is the first thing a follow-up should do; the model still has no trained
+parameters and says so in the Method tab.

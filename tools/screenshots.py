@@ -26,6 +26,11 @@ def free_port() -> int:
 
 
 def main() -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--grid", default="", help="optional converted GRID dataset to capture too")
+    args = parser.parse_args()
     port = free_port()
     server = subprocess.Popen(
         [sys.executable, "-m", "http.server", str(port), "--bind", "127.0.0.1", "--directory", str(ROOT)],
@@ -86,6 +91,20 @@ def main() -> int:
             page.wait_for_timeout(300)
             print("report lines:", len(page.locator("#report-text").inner_text().splitlines()))
             page.screenshot(path=OUT / "insights.png")
+
+            if args.grid:
+                page.click("#tab-draft")
+                page.wait_for_timeout(200)
+                page.set_input_files("#dataset-file", args.grid)
+                page.wait_for_timeout(900)
+                page.screenshot(path=OUT / "draft-grid.png")
+                page.click("#tab-scout")
+                page.wait_for_timeout(700)
+                page.screenshot(path=OUT / "scout-grid.png", full_page=True)
+                page.click("#tab-macro")
+                page.wait_for_timeout(600)
+                page.screenshot(path=OUT / "macro-grid.png", full_page=True)
+                print("grid banner:", page.locator("#dataset-banner").inner_text()[:70])
 
             phone = browser.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=2)
             phone.goto(base, wait_until="networkidle")

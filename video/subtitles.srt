@@ -1,0 +1,35 @@
+1
+00:00:03,150 --> 00:00:11,850
+A League coach keeps four spreadsheets before a match: pick and ban history, objective timings, jungle routes, and the draft itself. Fearless Draft breaks the second one by game three.
+
+2
+00:00:12,150 --> 00:00:25,750
+Draftroom puts them on one board. Twenty steps, ten bans, ten picks. Every champion picked is gone for the rest of the series.
+
+3
+00:00:26,050 --> 00:00:38,550
+Each move reprices the draft: blue at 53.3%, and the reasons are named — engage, frontline, scaling. Not a black box.
+
+4
+00:00:38,850 --> 00:00:54,550
+Not a demo dataset: the official GRID feed for the 2026 LCS — 74 series, 210 games. Sentinels picked Jarvan IV in 8 of 43 games, with the denominator next to the rate.
+
+5
+00:00:54,850 --> 00:01:04,250
+Their fearless record says what a ban is worth: 20 percentage points. With both teams loaded, the same table compares our pool with theirs.
+
+6
+00:01:04,550 --> 00:01:14,750
+The macro view turns objective clocks into the first ten minutes. The feed has no ward or camp data — so the console says so instead of drawing a map.
+
+7
+00:01:15,050 --> 00:01:25,650
+Verified: 44 engine tests, 9 bundle checks, and every converted game's winner matched against GRID's own metadata — 420 of 420.
+
+8
+00:01:25,950 --> 00:01:37,150
+Part of this build was written by Junie, JetBrains' coding agent, in a recorded session: the head-to-head comparison and its tests. The rest is a static site.
+
+9
+00:01:37,450 --> 00:01:45,150
+Draftroom — draft, scouting and macro in one offline console, and it says where every number came from.

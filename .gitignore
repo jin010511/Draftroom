@@ -13,3 +13,7 @@ grid-data/
 *.parquet
 *.duckdb
 *.sqlite
+
+# Demo video working files: the cut is committed, the recorded clips and sampled frames are not.
+video/clips/
+video/frames/

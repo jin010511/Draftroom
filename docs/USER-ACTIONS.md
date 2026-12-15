@@ -1,63 +1,66 @@
 # What the entrant still has to do
 
-Status on 2026-12-12. Deadline: **2027-01-13 04:00 KST** (Jan 12, 2027, 11:00 am PST).
+Status 2026-12-15 22:00 KST. Deadline: **2027-01-13 04:00 KST** (Jan 12, 2027, 11:00 am PST). Judging
+2027-01-27 → 02-03 PST, winners around 2027-02-08.
 
-## Done
+Everything below is either a phone tap or a form only the entrant can submit. Nothing here needs a
+computer.
 
-- Registered on Devpost (`cloud9.devpost.com`, "Join Hackathon") with the GitHub account `@jin010511`.
-- Devpost project draft `1346234` created: name and elevator pitch in, steps 1–2 of 5 saved.
-- Repository public and pushed: <https://github.com/jin010511/Draftroom> (MIT at the root, `.idea/` and
-  `.junie/` committed as supporting evidence, commit e-mail `jin010511@users.noreply.github.com`).
-- Light console theme applied (rule 2 of `contest-board/VIDEO-GUIDELINES.md`), Node 32/32 and pytest 9/9
-  green, screenshots re-captured on the new theme.
+## 1. Enable GitHub Pages — 2 minutes, phone
 
-## 1. One tap: enable GitHub Pages (2 minutes, phone is fine)
+`github.com/jin010511/Draftroom` → **Settings** → **Pages** → Source *Deploy from a branch* → Branch
+`main`, folder `/ (root)` → **Save**.
 
-`github.com/jin010511/Draftroom` → **Settings** → **Pages** → Source: *Deploy from a branch* →
-Branch `main`, folder `/ (root)` → **Save**. The demo then lives at
-<https://jin010511.github.io/Draftroom/>.
+Then open <https://jin010511.github.io/Draftroom/> on the phone, tap all five tabs, and confirm the
+sample dataset loads. Until this is done the link returns 404, and the submission has no working-project
+URL.
 
-Until that is done the same files are live at
-<https://raw.githack.com/jin010511/Draftroom/main/index.html>. Check the deployed page the way a judge
-will: open it on a phone, click all five tabs, confirm the dataset loads.
+## 2. Upload the demo video to YouTube — 5 minutes, phone
 
-## 2. Produce the JetBrains tooling evidence (routes in `docs/TOOLING.md`)
+File: `contest-board/projects/cloud9-jetbrains-2026/video/draftroom-demo.mp4` (1:45, 4.7 MB).
 
-The rules require the project to be built with at least one JetBrains tool and a sentence saying which
-tool did what. What exists today: the `.idea/` project configuration, `.junie/guidelines.md`, and a Junie
-CLI install that has not been authenticated yet.
+- Title, description, tags and the full checklist: `video/YOUTUBE.md`
+- Visibility **Public** (the rules require a public link), not "for kids"
+- Optional: upload `video/subtitles.srt` as English captions (the video already has them burned in)
 
-- **Route A (no IDE needed):** on any Linux/macOS/Windows machine with a browser, install the Junie CLI,
-  run `junie` in this folder, sign in with the JetBrains account (student account, `202300224@…`), ask
-  for one real change, keep the diff.
-- **Route B (phone only):** `air.jetbrains.cloud` → sign in → open this repository in a cloud
-  environment. Today it answers `org-forbidden` (Air web access is rolling out).
-- Then update `docs/TOOLING.md`'s statement to what actually happened and capture the screenshot or clip.
+Send the watch URL back so it can be pasted into Devpost and `SUBMISSION.md`.
 
-## 3. Record the demo video (≤3 minutes, public on YouTube)
+## 3. Finish the Devpost submission — 10 minutes, phone (reCAPTCHA needed)
 
-Follow `docs/VIDEO-PLAN.md`: four blocks, English narration with timecodes, at most two emphasised
-figures per scene, subtitles within 0.5 s of the cut. Paste the narration table into a TTS tool and
-keep the breath marks. Before uploading, check every on-screen number against the running build.
+Open the existing draft on Devpost (project draft `1346234`) or start the form again if it expired:
 
-## 4. Finish the Devpost submission
+| Field | Value |
+| --- | --- |
+| Category | Category 2 (LoL) — Macro Scouting & Draft Management System |
+| Project name | Draftroom — fearless draft, real GRID scouting and macro prep for LoL coaches |
+| Elevator pitch / description | `SUBMISSION.md` → "Elevator pitch", "What it does", "How we built it" |
+| Code repository | <https://github.com/jin010511/Draftroom> |
+| Working project | <https://jin010511.github.io/Draftroom/> (after step 1) |
+| Demo video | the YouTube URL from step 2 |
+| Methodology write-up | `docs/METHODOLOGY.md` (paste, or link to the repo) |
+| Tooling explanation | `docs/TOOLING.md` → "Honest tooling statement for the submission form" |
+| Bonus (optional) | <https://github.com/jin010511/Draftroom/blob/main/docs/junie/JUNIE-SESSION-2026-12-15.md> |
+| Screenshots | `screenshots/draft.png`, `draft-in-progress.png`, `scout.png`, `scout-grid.png`, `macro.png`, `insights.png`, `phone.png` |
 
-Steps 3–5 of the draft. Step 3 (Project details) needs the demo video URL before it can be saved; the
-About and "Built with" blocks come from `SUBMISSION.md`.
+Devpost shows a reCAPTCHA on "Create project"/submit — that is the entrant's to tap. After submitting,
+keep the receipt screen (submission number) and send it back.
 
-- Category: **Category 2 (LoL) — Macro Scouting & Draft Management System**.
-- Code repository: <https://github.com/jin010511/Draftroom>.
-- Working project: the Pages URL from step 1.
-- Text description: the "What it does" / "How we built it" blocks of `SUBMISSION.md`.
-- Methodology write-up: `docs/METHODOLOGY.md`.
-- Tooling explanation: from `docs/TOOLING.md`, after step 2.
-- Demo video URL, then screenshots `screenshots/draft.png`, `draft-in-progress.png`, `scout.png`,
-  `macro.png`, `insights.png`, `phone.png`.
-- Optional bonus: the Junie clip or a short case study.
+## 4. Decide on the optional bonus
 
-## 5. About the data (read before writing the description)
+The "Best AI-Powered Workflow Story" ($1,000) accepts a written case study. The file
+`docs/junie/JUNIE-SESSION-2026-12-15.md` is ready to submit as a repo link. If a 40-second clip of the
+Junie session is wanted instead, that needs a computer with the Junie CLI signed in — say so and the
+clip will be recorded next time one is available.
 
-The dataset is synthetic and the page says so in the banner, the README, the licence and the report
-footer. Keep that statement in the submission. If you import a real GRID export,
-`docs/GRID-IMPORT.md` describes the mapping; say which patch and which sample, and refresh the
-screenshots and the video so they match.
+## 5. Not required, but it is what would close the last points
+
+- Editorial ratings for the LCS champions the catalogue does not cover (imported picks currently count as
+  a neutral profile). Roughly two days; after the deadline is fine.
+- One real coach trying it against a real opponent and reporting a wrong number. That feedback is worth
+  more than any further feature.
+
+## About the data (read before writing the description)
+
+The committed dataset is synthetic, and the banners say so. The GRID conversion is real but the data is
+**not in the repository** — the licence forbids redistribution, and `.gitignore` blocks it. Do not paste a
+converted dataset, a screenshot of raw feed rows, or a link to one, into the submission or a public post.

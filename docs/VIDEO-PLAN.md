@@ -1,5 +1,15 @@
 # Demo video plan — 2:40, English, four blocks
 
+> **As produced (2026-12-15):** `video/draftroom-demo.mp4`, **1:45**, 1280×720, H.264/AAC, English
+> narration (AI voice) with burned-in English captions. It follows the four blocks below, with two
+> changes forced by what the build now does: the middle block loads a dataset converted from the
+> official GRID feed and scouts a real LCS 2026 opponent, and the verification block quotes 44 Node
+> tests, 9 bundle checks and the 420/420 metadata cross-check instead of the older 32/9 numbers.
+> `video/build_video.py` holds the exact timeline, `tools/demo_capture.py` re-records the clips, and
+> `video/YOUTUBE.md` has the upload sheet. The storyboard below is the original plan and stays as the
+> record of it.
+
+
 Production plan for the Devpost demo video (max 3 minutes, public on YouTube). It follows the
 seven production rules in `contest-board/VIDEO-GUIDELINES.md` and replaces the shot-by-shot notes in
 `docs/DEMO-SCRIPT.md` where they differ. Every number below is what the app itself shows; nothing is

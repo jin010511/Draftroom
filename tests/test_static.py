@@ -99,9 +99,16 @@ def test_required_files_exist():
 
 
 def test_license_is_mit():
+    # LICENSE must read as plain MIT so GitHub detects it in the About section; the third-party
+    # notices live in NOTICE.md, and this checks that they were not lost in the move.
     text = (ROOT / "LICENSE").read_text(encoding="utf-8")
     assert text.startswith("MIT License")
-    assert "Riot Games" in text, "The champion-name notice must stay in the licence."
+    assert "Permission is hereby granted" in text
+    assert "Riot Games" not in text, "NOTICE.md carries the notices; LICENSE stays plain MIT"
+    notices = (ROOT / "NOTICE.md").read_text(encoding="utf-8")
+    assert "Riot Games" in notices, "The champion-name notice must stay somewhere in the repository."
+    assert "GRID" in notices
+    assert "redistribution" in notices.lower(), "the GRID licence limit must be stated"
 
 
 def test_page_has_no_third_party_assets():
