@@ -91,6 +91,8 @@ function renderDatasetBanner() {
   }
   const brandSub = $(".brand-sub");
   if (brandSub) brandSub.textContent = `Fearless draft & macro scouting · ${datasetLabel()}`;
+  const insightsHint = $("#insights-hint");
+  if (insightsHint) insightsHint.textContent = `Generated from ${datasetLabel()}; safe to paste into a coach's doc.`;
   const footer = $("#footer-source");
   if (footer) footer.textContent = `Draftroom · offline coaching console · MIT · ${datasetLabel()}`;
 }
